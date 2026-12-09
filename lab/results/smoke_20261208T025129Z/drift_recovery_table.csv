@@ -1,0 +1,10 @@
+phase,config,scenario,policy,runs,recovered,recovery_s_mean,recovery_s_ci95,pre_drift_demand_per_req
+smoke,S8x2-eager,drift_abrupt,EWMA+R1,1,1,5.0,,0.5833333333333334
+smoke,S8x2-eager,drift_abrupt,EWMA+admission,1,1,5.0,,0.5833333333333334
+smoke,S8x2-eager,drift_abrupt,Freq-retain,1,1,5.0,,0.5833333333333334
+smoke,S8x2-eager,drift_abrupt,LRU,1,1,5.0,,0.5833333333333334
+smoke,S8x2-eager,drift_abrupt,LRU (A/A),1,1,5.0,,0.5833333333333334
+smoke,S8x2-eager,drift_abrupt,LogReg+admission,1,1,5.0,,0.5833333333333334
+smoke,S8x2-eager,drift_abrupt,LogReg+idle,1,1,5.0,,0.5833333333333334
+smoke,S8x2-eager,drift_abrupt,Markov+admission,1,1,5.0,,0.5833333333333334
+smoke,S8x2-eager,drift_abrupt,Oracle+admission,1,1,19.0,,0.16666666666666666

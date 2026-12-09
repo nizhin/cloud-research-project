@@ -1,0 +1,16 @@
+check,passed,detail
+every request completed,True,0 incomplete
+every request produced exactly output_tokens tokens,True,
+no CPU/disk adapter reloads during replays,True,0 reloads
+GPU never held more adapters than slots,True,
+LRU and Freq-retain made zero prefetches,True,
+every prefetch classified useful or wasted,True,
+identical traces across policies in each cell,True,
+every cell has an LRU baseline,True,
+"[S8x2-eager] priming gives LRU order [S, 1..S-1]",True,
+[S8x2-eager] forced miss evicts adapter 2 (the LRU),True,
+[S8x2-eager] repeat request is a GPU hit,True,
+[S8x2-eager] GPU never above max_loras,True,
+[S8x2-eager] diagnostic: no CPU/disk reloads,True,
+[S8x2-eager] calibration knee inside the probed range,True,knee 2.0 req/s
+no failed replays outstanding,True,

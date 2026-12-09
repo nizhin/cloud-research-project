@@ -1,0 +1,17 @@
+{
+  "8": {
+    "candidate_windows": 3451,
+    "min_per_function": 3,
+    "usable": true
+  },
+  "32": {
+    "candidate_windows": 1358,
+    "min_per_function": 1,
+    "usable": true
+  },
+  "64": {
+    "candidate_windows": 0,
+    "min_per_function": 1,
+    "usable": false
+  }
+}

@@ -1,0 +1,77 @@
+check,passed,detail
+every request completed,True,0 incomplete
+every request produced exactly output_tokens tokens,True,
+no CPU/disk adapter reloads during replays,True,0 reloads
+GPU never held more adapters than slots,True,
+LRU and Freq-retain made zero prefetches,True,
+every prefetch classified useful or wasted,True,
+identical traces across policies in each cell,True,
+every cell has an LRU baseline,True,
+"[L32x8-eager] priming gives LRU order [S, 1..S-1]",True,
+[L32x8-eager] forced miss evicts adapter 8 (the LRU),True,
+[L32x8-eager] repeat request is a GPU hit,True,
+[L32x8-eager] GPU never above max_loras,True,
+[L32x8-eager] diagnostic: no CPU/disk reloads,True,
+[L32x8-eager] calibration knee inside the probed range,True,knee 2.0 req/s
+"[L64x16-cuda_graphs] priming gives LRU order [S, 1..S-1]",True,
+[L64x16-cuda_graphs] forced miss evicts adapter 16 (the LRU),True,
+[L64x16-cuda_graphs] repeat request is a GPU hit,True,
+[L64x16-cuda_graphs] GPU never above max_loras,True,
+[L64x16-cuda_graphs] diagnostic: no CPU/disk reloads,True,
+[L64x16-cuda_graphs] calibration knee inside the probed range,True,knee 4.0 req/s
+"[L64x16-eager] priming gives LRU order [S, 1..S-1]",True,
+[L64x16-eager] forced miss evicts adapter 16 (the LRU),True,
+[L64x16-eager] repeat request is a GPU hit,True,
+[L64x16-eager] GPU never above max_loras,True,
+[L64x16-eager] diagnostic: no CPU/disk reloads,True,
+[L64x16-eager] calibration knee inside the probed range,True,knee 2.0 req/s
+"[L64x8-eager] priming gives LRU order [S, 1..S-1]",True,
+[L64x8-eager] forced miss evicts adapter 8 (the LRU),True,
+[L64x8-eager] repeat request is a GPU hit,True,
+[L64x8-eager] GPU never above max_loras,True,
+[L64x8-eager] diagnostic: no CPU/disk reloads,True,
+[L64x8-eager] calibration knee inside the probed range,True,knee 2.0 req/s
+"[L8x2-eager] priming gives LRU order [S, 1..S-1]",True,
+[L8x2-eager] forced miss evicts adapter 2 (the LRU),True,
+[L8x2-eager] repeat request is a GPU hit,True,
+[L8x2-eager] GPU never above max_loras,True,
+[L8x2-eager] diagnostic: no CPU/disk reloads,True,
+[L8x2-eager] calibration knee inside the probed range,True,knee 2.0 req/s
+"[M32x8-eager] priming gives LRU order [S, 1..S-1]",True,
+[M32x8-eager] forced miss evicts adapter 8 (the LRU),True,
+[M32x8-eager] repeat request is a GPU hit,True,
+[M32x8-eager] GPU never above max_loras,True,
+[M32x8-eager] diagnostic: no CPU/disk reloads,True,
+[M32x8-eager] calibration knee inside the probed range,True,knee 8.0 req/s
+"[M64x16-eager] priming gives LRU order [S, 1..S-1]",True,
+[M64x16-eager] forced miss evicts adapter 16 (the LRU),True,
+[M64x16-eager] repeat request is a GPU hit,True,
+[M64x16-eager] GPU never above max_loras,True,
+[M64x16-eager] diagnostic: no CPU/disk reloads,True,
+[M64x16-eager] calibration knee inside the probed range,True,knee 12.0 req/s
+"[M8x2-eager] priming gives LRU order [S, 1..S-1]",True,
+[M8x2-eager] forced miss evicts adapter 2 (the LRU),True,
+[M8x2-eager] repeat request is a GPU hit,True,
+[M8x2-eager] GPU never above max_loras,True,
+[M8x2-eager] diagnostic: no CPU/disk reloads,True,
+[M8x2-eager] calibration knee inside the probed range,True,knee 2.0 req/s
+"[S32x8-eager] priming gives LRU order [S, 1..S-1]",True,
+[S32x8-eager] forced miss evicts adapter 8 (the LRU),True,
+[S32x8-eager] repeat request is a GPU hit,True,
+[S32x8-eager] GPU never above max_loras,True,
+[S32x8-eager] diagnostic: no CPU/disk reloads,True,
+[S32x8-eager] calibration knee inside the probed range,True,knee 12.0 req/s
+"[S64x16-eager] priming gives LRU order [S, 1..S-1]",True,
+[S64x16-eager] forced miss evicts adapter 16 (the LRU),True,
+[S64x16-eager] repeat request is a GPU hit,True,
+[S64x16-eager] GPU never above max_loras,True,
+[S64x16-eager] diagnostic: no CPU/disk reloads,True,
+[S64x16-eager] calibration knee inside the probed range,True,knee 16.0 req/s
+"[S8x2-eager] priming gives LRU order [S, 1..S-1]",True,
+[S8x2-eager] forced miss evicts adapter 2 (the LRU),True,
+[S8x2-eager] repeat request is a GPU hit,True,
+[S8x2-eager] GPU never above max_loras,True,
+[S8x2-eager] diagnostic: no CPU/disk reloads,True,
+[S8x2-eager] calibration knee inside the probed range,True,knee 2.0 req/s
+no failed replays outstanding,True,
+every quarantined replay was rerun,True,

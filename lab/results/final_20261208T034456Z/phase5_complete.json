@@ -1,0 +1,11 @@
+{
+  "phase": "phase5",
+  "replays_planned": 202,
+  "replays_done": 202,
+  "not_done": [],
+  "validity_all_passed": true,
+  "validity_failed": [],
+  "finished_utc": "20261208T145122Z",
+  "new_replays_this_process": 24,
+  "minutes_this_process": 30.5
+}

@@ -218,3 +218,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---- LoRA cache project ----
+# Adapter weights (12 GB) rebuild from seeds; the manifests (sizes, SHA-256) are tracked.
+lab/adapters/*/adapter_*/
+lab/adapters/*/.tmp_adapter_*/
+# The raw Azure trace downloads on first use; the compact CSV the notebook reads is tracked.
+lab/azure/*.rar
+lab/azure/*.txt
+lab/*_bundle.zip
+lab/executed_pending/
+# Rebuilt from replays/ by the analysis preset.
+lab/results/*/aggregate/
+deck/node_modules/
+*.tmp
+.DS_Store
+# Papermill logs of each preset are part of the run record.
+!lab/results/*/executed/*.log
+lab/old/

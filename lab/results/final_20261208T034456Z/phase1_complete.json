@@ -1,0 +1,144 @@
+{
+  "phase": "phase1",
+  "calibrations": {
+    "S8x2-eager": {
+      "load_ms": 4.129381999518955,
+      "load_ms_ci95": [
+        3.748815999188082,
+        4.555194999738887
+      ],
+      "decode_step_ms": 29.38914449987351,
+      "load_over_step": 0.14050705012991202,
+      "knee_rate": 2.0,
+      "unloaded_ttft_ms": 31.467732000237447,
+      "overhead_ms": 0.15267900062099216
+    },
+    "M8x2-eager": {
+      "load_ms": 11.037885500627453,
+      "load_ms_ci95": [
+        10.898861999976361,
+        11.85426300025938
+      ],
+      "decode_step_ms": 30.198920499969972,
+      "load_over_step": 0.36550596239486205,
+      "knee_rate": 2.0,
+      "unloaded_ttft_ms": 31.877227000222774,
+      "overhead_ms": 0.23771149972162675
+    },
+    "L8x2-eager": {
+      "load_ms": 22.575877000235778,
+      "load_ms_ci95": [
+        21.91038450018823,
+        23.575202999381872
+      ],
+      "decode_step_ms": 30.32305400029145,
+      "load_over_step": 0.744511980884867,
+      "knee_rate": 2.0,
+      "unloaded_ttft_ms": 32.23878499920829,
+      "overhead_ms": 0.24315549944731174
+    }
+  },
+  "headroom": [
+    {
+      "class": "L",
+      "library": 8,
+      "load_ms": 22.575877000235778,
+      "decode_step_ms": 30.32305400029145,
+      "load_over_step": 0.744511980884867,
+      "lru_misses_per_req": 0.5943869636535648,
+      "headroom_estimate_ms": 13.418806981986492,
+      "sim_oracle_gain_load_delay_ms": 5.350269625521735
+    },
+    {
+      "class": "L",
+      "library": 32,
+      "load_ms": 22.575877000235778,
+      "decode_step_ms": 30.32305400029145,
+      "load_over_step": 0.744511980884867,
+      "lru_misses_per_req": 0.40729001846926205,
+      "headroom_estimate_ms": 9.194929360385819,
+      "sim_oracle_gain_load_delay_ms": 10.335378306304822
+    },
+    {
+      "class": "L",
+      "library": 64,
+      "load_ms": 22.575877000235778,
+      "decode_step_ms": 30.32305400029145,
+      "load_over_step": 0.744511980884867,
+      "lru_misses_per_req": 0.3693347586525863,
+      "headroom_estimate_ms": 8.338056083252555,
+      "sim_oracle_gain_load_delay_ms": 9.144159641286324
+    },
+    {
+      "class": "M",
+      "library": 8,
+      "load_ms": 11.037885500627453,
+      "decode_step_ms": 30.198920499969972,
+      "load_over_step": 0.36550596239486205,
+      "lru_misses_per_req": 0.5956146429989246,
+      "headroom_estimate_ms": 6.574326231919227,
+      "sim_oracle_gain_load_delay_ms": 2.7000171535825377
+    },
+    {
+      "class": "M",
+      "library": 32,
+      "load_ms": 11.037885500627453,
+      "decode_step_ms": 30.198920499969972,
+      "load_over_step": 0.36550596239486205,
+      "lru_misses_per_req": 0.40729001846926205,
+      "headroom_estimate_ms": 4.495620589412155,
+      "sim_oracle_gain_load_delay_ms": 5.042750278229338
+    },
+    {
+      "class": "M",
+      "library": 64,
+      "load_ms": 11.037885500627453,
+      "decode_step_ms": 30.198920499969972,
+      "load_over_step": 0.36550596239486205,
+      "lru_misses_per_req": 0.3693347586525863,
+      "headroom_estimate_ms": 4.0766747774091225,
+      "sim_oracle_gain_load_delay_ms": 4.451328700300516
+    },
+    {
+      "class": "S",
+      "library": 8,
+      "load_ms": 4.129381999518955,
+      "decode_step_ms": 29.38914449987351,
+      "load_over_step": 0.14050705012991202,
+      "lru_misses_per_req": 0.5943822585552028,
+      "headroom_estimate_ms": 2.4544313993112756,
+      "sim_oracle_gain_load_delay_ms": 1.0222543822601455
+    },
+    {
+      "class": "S",
+      "library": 32,
+      "load_ms": 4.129381999518955,
+      "decode_step_ms": 29.38914449987351,
+      "load_over_step": 0.14050705012991202,
+      "lru_misses_per_req": 0.4062230621697476,
+      "headroom_estimate_ms": 1.677450200713225,
+      "sim_oracle_gain_load_delay_ms": 1.8150323719231214
+    },
+    {
+      "class": "S",
+      "library": 64,
+      "load_ms": 4.129381999518955,
+      "decode_step_ms": 29.38914449987351,
+      "load_over_step": 0.14050705012991202,
+      "lru_misses_per_req": 0.3693347586525863,
+      "headroom_estimate_ms": 1.5251243041766676,
+      "sim_oracle_gain_load_delay_ms": 1.5985255838279686
+    }
+  ],
+  "gate_recommendation": "proceed to Phase 2: class L headroom estimate (13.4 ms) exceeds the midterm noise (5\u201310 ms)",
+  "finished_utc": "20261208T040252Z",
+  "check_load_cost_rises_with_class": true,
+  "host_memory_check": {
+    "config": "L64x16-eager",
+    "mem_available_before_GiB": 22.1,
+    "mem_available_with_engine_GiB": 11.8,
+    "swap_used_GiB": 0.01,
+    "register_s": 13.5,
+    "passed": true
+  }
+}

@@ -1,0 +1,829 @@
+{
+  "experiment": {
+    "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "vllm_version": "0.32.0",
+    "max_num_seqs": 16,
+    "max_num_batched_tokens": 2048,
+    "max_model_len": 512,
+    "gpu_memory_utilization": 0.6,
+    "prompt_tokens": 64,
+    "output_tokens": 16,
+    "seed": 7,
+    "pin_memory": false,
+    "adapter_classes": {
+      "S": {
+        "rank": 8,
+        "modules": [
+          "q_proj",
+          "v_proj"
+        ]
+      },
+      "M": {
+        "rank": 16,
+        "modules": [
+          "q_proj",
+          "k_proj",
+          "v_proj",
+          "o_proj",
+          "gate_proj",
+          "up_proj",
+          "down_proj"
+        ]
+      },
+      "L": {
+        "rank": 64,
+        "modules": [
+          "q_proj",
+          "k_proj",
+          "v_proj",
+          "o_proj",
+          "gate_proj",
+          "up_proj",
+          "down_proj"
+        ]
+      }
+    },
+    "adapters_per_class": 64,
+    "library_sizes": [
+      8,
+      32,
+      64
+    ],
+    "slot_fraction": 0.25,
+    "slot_fraction_small": 0.125,
+    "duration_s": 60.0,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "diag_repeats": 20,
+    "diag_gap_s": 0.4,
+    "diag_prefetch_offset_s": 0.05,
+    "probe_rates": [
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      3.0,
+      4.0,
+      6.0,
+      8.0,
+      12.0,
+      16.0,
+      24.0,
+      32.0
+    ],
+    "probe_duration_s": 20.0,
+    "knee_ttft_factor": 2.0,
+    "load_levels": {
+      "light": 0.35,
+      "moderate": 0.7,
+      "heavy": 1.0
+    },
+    "warmup_replay_s": 20.0,
+    "prior_calibration": {
+      "S": {
+        "knee_rate": 8.0,
+        "step_ms": 25.0,
+        "unloaded_ttft_ms": 40.0,
+        "load_ms": 2.0
+      },
+      "M": {
+        "knee_rate": 6.0,
+        "step_ms": 28.0,
+        "unloaded_ttft_ms": 45.0,
+        "load_ms": 10.0
+      },
+      "L": {
+        "knee_rate": 4.0,
+        "step_ms": 35.0,
+        "unloaded_ttft_ms": 55.0,
+        "load_ms": 30.0
+      }
+    },
+    "tick_s": 0.25,
+    "horizon_s": 2.0,
+    "ewma_alpha": 0.1,
+    "min_rate": 0.05,
+    "markov_beta_grid": [
+      0.05,
+      0.2,
+      1.0,
+      3.0,
+      10.0
+    ],
+    "markov_decay_grid": [
+      0.002,
+      0.01,
+      0.03,
+      0.1,
+      0.3
+    ],
+    "logreg_alpha_grid": [
+      0.0001,
+      0.001,
+      0.01
+    ],
+    "logreg_min_rows": 400,
+    "logreg_min_pos": 20,
+    "logreg_since_cap_s": 30.0,
+    "freq_decay": 0.002,
+    "admit_margin_grid": [
+      0.0,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "prefetch_budget_grid": [
+      1.0,
+      2.0,
+      4.0
+    ],
+    "sim_seeds": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "tuning_seeds": [
+      500,
+      501,
+      502,
+      503
+    ],
+    "aa_repeats": 1,
+    "slo_ttft_factor": 2.0,
+    "slo_rate_fracs": [
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5,
+      2.0
+    ],
+    "slo_scenario": "skewed_steady",
+    "sweep_seeds": [
+      0,
+      1
+    ],
+    "recovery_window_s": 5.0,
+    "recovery_pre_s": 10.0,
+    "recovery_tolerance": 0.2,
+    "recovery_hold_s": 5.0,
+    "noise_quantile": 0.95,
+    "watchdog_factor": 3.0,
+    "max_attempts": 2,
+    "backup_every": 10,
+    "azure_url": "https://raw.githubusercontent.com/Azure/AzurePublicDataset/master/data/AzureFunctionsInvocationTraceForTwoWeeksJan2021.rar",
+    "azure_window_s": 180.0,
+    "azure_min_per_function": 3,
+    "azure_min_windows": 20
+  },
+  "run": {
+    "created_utc": "20261208T034456Z",
+    "kind": "final",
+    "environment_keys": {
+      "vllm": "0.32.0",
+      "gpu_name": "NVIDIA GeForce RTX 5060 Ti",
+      "pin_memory": false
+    },
+    "pin_memory_measurement": {
+      "copies": [
+        {
+          "MB": 2,
+          "pageable_ms": 0.1729313000168986,
+          "pinned_ms": 0.1337242999852606,
+          "ratio": 1.2931927857237577
+        },
+        {
+          "MB": 37,
+          "pageable_ms": 2.395593899996129,
+          "pinned_ms": 1.410455300015201,
+          "ratio": 1.6984543217855332
+        },
+        {
+          "MB": 148,
+          "pageable_ms": 9.626843500018367,
+          "pinned_ms": 5.465290000006462,
+          "ratio": 1.7614515423713992
+        }
+      ],
+      "pinned_MB_achieved": 8584,
+      "pin_9p5GB_ok": false,
+      "pin_memory": false,
+      "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+      "measured_utc": "20261208T024231Z"
+    },
+    "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "target_regime": "L64x16-eager",
+    "git_commit": "221871d66c73390515c61b1ea6accafcb159470c",
+    "notebook_sha256": "e599a908cad71b5bdae8fc0034077f33df35f71b1293e425b540c7a3156b865a",
+    "presets_run": [
+      {
+        "preset": "phase1",
+        "utc": "20261208T034456Z",
+        "fault": null
+      },
+      {
+        "preset": "phase1",
+        "utc": "20261208T040206Z",
+        "fault": null
+      },
+      {
+        "preset": "phase2",
+        "utc": "20261208T041105Z",
+        "fault": null
+      },
+      {
+        "preset": "night2",
+        "utc": "20261208T082914Z",
+        "fault": null
+      },
+      {
+        "preset": "analysis",
+        "utc": "20261208T141803Z",
+        "fault": null
+      },
+      {
+        "preset": "night2",
+        "utc": "20261208T142016Z",
+        "fault": null
+      },
+      {
+        "preset": "analysis",
+        "utc": "20261208T145200Z",
+        "fault": null
+      },
+      {
+        "preset": "phase6",
+        "utc": "20261208T145312Z",
+        "fault": null
+      },
+      {
+        "preset": "analysis",
+        "utc": "20261208T163632Z",
+        "fault": null
+      },
+      {
+        "preset": "phase7",
+        "utc": "20261208T220024Z",
+        "fault": null
+      },
+      {
+        "preset": "phase8",
+        "utc": "20261208T233508Z",
+        "fault": null
+      },
+      {
+        "preset": "phase8",
+        "utc": "20261209T012853Z",
+        "fault": null
+      },
+      {
+        "preset": "analysis",
+        "utc": "20261209T020536Z",
+        "fault": null
+      },
+      {
+        "preset": "analysis",
+        "utc": "20261209T020626Z",
+        "fault": null
+      },
+      {
+        "preset": "phase9",
+        "utc": "20261209T031245Z",
+        "fault": null
+      },
+      {
+        "preset": "analysis",
+        "utc": "20261209T042926Z",
+        "fault": null
+      },
+      {
+        "preset": "analysis",
+        "utc": "20261209T044230Z",
+        "fault": null
+      },
+      {
+        "preset": "night3",
+        "utc": "20261209T045747Z",
+        "fault": null
+      },
+      {
+        "preset": "analysis",
+        "utc": "20261209T115746Z",
+        "fault": null
+      },
+      {
+        "preset": "night3",
+        "utc": "20261209T115838Z",
+        "fault": null
+      },
+      {
+        "preset": "analysis",
+        "utc": "20261209T151751Z",
+        "fault": null
+      },
+      {
+        "preset": "analysis",
+        "utc": "20261209T153524Z",
+        "fault": null
+      },
+      {
+        "preset": "analysis",
+        "utc": "20261209T153800Z",
+        "fault": null
+      },
+      {
+        "preset": "analysis",
+        "utc": "20261209T153828Z",
+        "fault": null
+      },
+      {
+        "preset": "analysis",
+        "utc": "20261209T153850Z",
+        "fault": null
+      },
+      {
+        "preset": "analysis",
+        "utc": "20261209T153912Z",
+        "fault": null
+      },
+      {
+        "preset": "analysis",
+        "utc": "20261209T154001Z",
+        "fault": null
+      },
+      {
+        "preset": "analysis",
+        "utc": "20261209T154110Z",
+        "fault": null
+      },
+      {
+        "preset": "analysis",
+        "utc": "20261209T154239Z",
+        "fault": null
+      },
+      {
+        "preset": "analysis",
+        "utc": "20261209T154330Z",
+        "fault": null
+      },
+      {
+        "preset": "night4",
+        "utc": "20261209T154400Z",
+        "fault": null
+      },
+      {
+        "preset": "analysis",
+        "utc": "20261209T212854Z",
+        "fault": null
+      },
+      {
+        "preset": "analysis",
+        "utc": "20261209T212949Z",
+        "fault": null
+      },
+      {
+        "preset": "analysis",
+        "utc": "20261209T213025Z",
+        "fault": null
+      },
+      {
+        "preset": "analysis",
+        "utc": "20261209T213100Z",
+        "fault": null
+      },
+      {
+        "preset": "analysis",
+        "utc": "20261209T220553Z",
+        "fault": null
+      },
+      {
+        "preset": "prereg",
+        "utc": "20261209T220638Z",
+        "fault": null
+      },
+      {
+        "preset": "prereg",
+        "utc": "20261209T220752Z",
+        "fault": null
+      },
+      {
+        "preset": "analysis",
+        "utc": "20261209T221303Z",
+        "fault": null
+      },
+      {
+        "preset": "analysis",
+        "utc": "20261209T230128Z",
+        "fault": null
+      },
+      {
+        "preset": "analysis",
+        "utc": "20261209T230341Z",
+        "fault": null
+      },
+      {
+        "preset": "analysis",
+        "utc": "20261209T230500Z",
+        "fault": null
+      }
+    ],
+    "notebook_history": [
+      {
+        "git_commit": "221871d66c73390515c61b1ea6accafcb159470c",
+        "notebook_sha256": "1104ae95a15c173be20919505ae5d0919b5f0569505415968ebc19074c7fea40",
+        "resumed_utc": "20261208T040206Z"
+      },
+      {
+        "git_commit": "221871d66c73390515c61b1ea6accafcb159470c",
+        "notebook_sha256": "1104ae95a15c173be20919505ae5d0919b5f0569505415968ebc19074c7fea40",
+        "resumed_utc": "20261208T041105Z"
+      },
+      {
+        "git_commit": "221871d66c73390515c61b1ea6accafcb159470c",
+        "notebook_sha256": "1104ae95a15c173be20919505ae5d0919b5f0569505415968ebc19074c7fea40",
+        "resumed_utc": "20261208T082914Z"
+      },
+      {
+        "git_commit": "221871d66c73390515c61b1ea6accafcb159470c",
+        "notebook_sha256": "1104ae95a15c173be20919505ae5d0919b5f0569505415968ebc19074c7fea40",
+        "resumed_utc": "20261208T141803Z"
+      },
+      {
+        "git_commit": "221871d66c73390515c61b1ea6accafcb159470c",
+        "notebook_sha256": "f74e6851c87d06cb0a88d4262ba712d746a9c09fc6e236720f7dedc7d454403f",
+        "resumed_utc": "20261208T142016Z"
+      },
+      {
+        "git_commit": "221871d66c73390515c61b1ea6accafcb159470c",
+        "notebook_sha256": "dee52cec21b05d6275bc1cc48c0fdeaad0952f22f447ffcc5fc2a3c171352977",
+        "resumed_utc": "20261208T145200Z"
+      },
+      {
+        "git_commit": "221871d66c73390515c61b1ea6accafcb159470c",
+        "notebook_sha256": "5d24f85d00da20fb4438e635b26063f0a81fd0f3292d0c7e4b992c4c35469449",
+        "resumed_utc": "20261208T145312Z"
+      },
+      {
+        "git_commit": "221871d66c73390515c61b1ea6accafcb159470c",
+        "notebook_sha256": "5d24f85d00da20fb4438e635b26063f0a81fd0f3292d0c7e4b992c4c35469449",
+        "resumed_utc": "20261208T163632Z"
+      },
+      {
+        "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+        "notebook_sha256": "d78dab7f490dcd7537d5ed8f17e15fd430ff7af87032dc0375dcfd82207d2e4a",
+        "resumed_utc": "20261208T220024Z"
+      },
+      {
+        "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+        "notebook_sha256": "5daf43b31d4d6664f7cc83bcab7f8f573a78fefb91319ce035063e9590a45cd6",
+        "resumed_utc": "20261208T233508Z"
+      },
+      {
+        "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+        "notebook_sha256": "5daf43b31d4d6664f7cc83bcab7f8f573a78fefb91319ce035063e9590a45cd6",
+        "resumed_utc": "20261209T012853Z"
+      },
+      {
+        "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+        "notebook_sha256": "e6f9899ec16ab41fc31af632a59d30bd50d8d7638cdb09ec67e4fb04c20baaed",
+        "resumed_utc": "20261209T020536Z"
+      },
+      {
+        "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+        "notebook_sha256": "75e7a88db0436c9cafbe0ce60d44f0bc4a94372350c0e835f0faf93c2ef80ecc",
+        "resumed_utc": "20261209T020626Z"
+      },
+      {
+        "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+        "notebook_sha256": "91cc40381e1771728fbc9b2d64edbcb3b160e9bcf50af1b32c5302bc4f21cae1",
+        "resumed_utc": "20261209T031245Z"
+      },
+      {
+        "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+        "notebook_sha256": "91cc40381e1771728fbc9b2d64edbcb3b160e9bcf50af1b32c5302bc4f21cae1",
+        "resumed_utc": "20261209T042926Z"
+      },
+      {
+        "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+        "notebook_sha256": "91cc40381e1771728fbc9b2d64edbcb3b160e9bcf50af1b32c5302bc4f21cae1",
+        "resumed_utc": "20261209T044230Z"
+      },
+      {
+        "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+        "notebook_sha256": "2019e16ff5f1f3a5c1b2cfad1651de7ad41558e6717b49061a518f446515f395",
+        "resumed_utc": "20261209T045747Z"
+      },
+      {
+        "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+        "notebook_sha256": "77a89dd0c809492220819163b57afad6bbe54ffa1b3281e4b7a44a54b2344065",
+        "resumed_utc": "20261209T115746Z"
+      },
+      {
+        "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+        "notebook_sha256": "77a89dd0c809492220819163b57afad6bbe54ffa1b3281e4b7a44a54b2344065",
+        "resumed_utc": "20261209T115838Z"
+      },
+      {
+        "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+        "notebook_sha256": "77a89dd0c809492220819163b57afad6bbe54ffa1b3281e4b7a44a54b2344065",
+        "resumed_utc": "20261209T151751Z"
+      },
+      {
+        "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+        "notebook_sha256": "77a89dd0c809492220819163b57afad6bbe54ffa1b3281e4b7a44a54b2344065",
+        "resumed_utc": "20261209T153524Z"
+      },
+      {
+        "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+        "notebook_sha256": "6af3e94eb5a0e2d4e86fe9d33aadd873a9a846d063b49c23fc66feae495d6e87",
+        "resumed_utc": "20261209T153800Z"
+      },
+      {
+        "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+        "notebook_sha256": "6af3e94eb5a0e2d4e86fe9d33aadd873a9a846d063b49c23fc66feae495d6e87",
+        "resumed_utc": "20261209T153828Z"
+      },
+      {
+        "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+        "notebook_sha256": "0a1daaa0a9edf3b0d559135782bcaa3de68ce40e42de47e40b511d7584c89776",
+        "resumed_utc": "20261209T153850Z"
+      },
+      {
+        "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+        "notebook_sha256": "0a1daaa0a9edf3b0d559135782bcaa3de68ce40e42de47e40b511d7584c89776",
+        "resumed_utc": "20261209T153912Z"
+      },
+      {
+        "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+        "notebook_sha256": "0a1daaa0a9edf3b0d559135782bcaa3de68ce40e42de47e40b511d7584c89776",
+        "resumed_utc": "20261209T154001Z"
+      },
+      {
+        "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+        "notebook_sha256": "7f1cb2f77dfcf7ecfd5fd090a600390cc007bd9205fd22478ab6d9bb9a102512",
+        "resumed_utc": "20261209T154110Z"
+      },
+      {
+        "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+        "notebook_sha256": "dddaf98df802b66124daee084c06864119b8988d5ff2555c2f5509753b355782",
+        "resumed_utc": "20261209T154239Z"
+      },
+      {
+        "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+        "notebook_sha256": "dddaf98df802b66124daee084c06864119b8988d5ff2555c2f5509753b355782",
+        "resumed_utc": "20261209T154330Z"
+      },
+      {
+        "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+        "notebook_sha256": "dddaf98df802b66124daee084c06864119b8988d5ff2555c2f5509753b355782",
+        "resumed_utc": "20261209T154400Z"
+      },
+      {
+        "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+        "notebook_sha256": "9d3238e9aa4b72c03233b471a7bccade5a522d93295826363b94730aefaa0b76",
+        "resumed_utc": "20261209T212854Z"
+      },
+      {
+        "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+        "notebook_sha256": "9d3238e9aa4b72c03233b471a7bccade5a522d93295826363b94730aefaa0b76",
+        "resumed_utc": "20261209T212949Z"
+      },
+      {
+        "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+        "notebook_sha256": "9d3238e9aa4b72c03233b471a7bccade5a522d93295826363b94730aefaa0b76",
+        "resumed_utc": "20261209T213025Z"
+      },
+      {
+        "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+        "notebook_sha256": "ffe839dde33de7fe4f541235d39a7d37ca3449016b0087cee9f24f82a8d91a04",
+        "resumed_utc": "20261209T213100Z"
+      },
+      {
+        "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+        "notebook_sha256": "d1aa2d51d4fcb8eb87056bd193eb1040a720277099b37a53c1413630423dae2f",
+        "resumed_utc": "20261209T220553Z"
+      },
+      {
+        "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+        "notebook_sha256": "d1aa2d51d4fcb8eb87056bd193eb1040a720277099b37a53c1413630423dae2f",
+        "resumed_utc": "20261209T220638Z"
+      },
+      {
+        "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+        "notebook_sha256": "47328bf0a7c3f8e0dbcb58e683aa0e5655620027d14d50ff7c00efd379460370",
+        "resumed_utc": "20261209T220752Z"
+      },
+      {
+        "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+        "notebook_sha256": "9efbb842cde9439bf7313c48bc05d748351a7231dbb586b68f8866f3d03314a0",
+        "resumed_utc": "20261209T221303Z"
+      },
+      {
+        "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+        "notebook_sha256": "b777a6816f5d5445890918912d0dfb130e67d005b9b6688d84eb6323b10ef229",
+        "resumed_utc": "20261209T230128Z"
+      },
+      {
+        "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+        "notebook_sha256": "b777a6816f5d5445890918912d0dfb130e67d005b9b6688d84eb6323b10ef229",
+        "resumed_utc": "20261209T230341Z"
+      },
+      {
+        "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+        "notebook_sha256": "8963f1463c52121d5a23db8dc89fb85cc806a6369262a54451acfe0110d17a58",
+        "resumed_utc": "20261209T230500Z"
+      }
+    ],
+    "gpu_policy_selection": {
+      "gpu_policies": [
+        "LRU",
+        "Freq-retain",
+        "EWMA+R1",
+        "EWMA+admission",
+        "Markov+idle",
+        "Oracle+admission"
+      ],
+      "best_learned": "Markov+idle",
+      "why": {
+        "fixed": "LRU baseline, Freq-retain (popularity without prediction), EWMA+R1 (midterm ablation), EWMA+admission (cost rule), Oracle+admission (headroom)",
+        "best_learned": "Markov+idle: lowest mean simulated \u0394 load delay vs LRU (in load units) among Markov/LogReg \u00d7 rules, over 9 configurations and 7 scenarios"
+      }
+    },
+    "target_regime_numbers": [
+      {
+        "config": "L32x8-eager",
+        "cls": "L",
+        "lib": 32,
+        "slots": 8,
+        "mode": "eager",
+        "oracle_gain_ms": 9.752697074801187,
+        "oracle_gain_ttft_ms": 10.742898359831042,
+        "ewma_adm_gain_ms": -0.3200093594673854,
+        "ewma_adm_gain_ttft_ms": -0.5467585353038338,
+        "aa_p95_load_delay_ms": 0.6731018085700367,
+        "aa_p95_ttft_mean_ms": 1.1315109221549804,
+        "load_ms": 22.642080499281292,
+        "load_over_step": 0.7580865317108497,
+        "lru_load_delay_ms": 17.020714690487296,
+        "captured_share": -0.0328123961005842,
+        "oracle_above_noise": true
+      },
+      {
+        "config": "L64x16-eager",
+        "cls": "L",
+        "lib": 64,
+        "slots": 16,
+        "mode": "eager",
+        "oracle_gain_ms": 10.038446787349766,
+        "oracle_gain_ttft_ms": 10.127314343602109,
+        "ewma_adm_gain_ms": -0.021889907730346714,
+        "ewma_adm_gain_ttft_ms": 0.1177349755917767,
+        "aa_p95_load_delay_ms": 0.3119247409044936,
+        "aa_p95_ttft_mean_ms": 2.4960240025840967,
+        "load_ms": 22.422195497711073,
+        "load_over_step": 0.7312800963147186,
+        "lru_load_delay_ms": 15.550455147157328,
+        "captured_share": -0.0021806070395204865,
+        "oracle_above_noise": true
+      },
+      {
+        "config": "L8x2-eager",
+        "cls": "L",
+        "lib": 8,
+        "slots": 2,
+        "mode": "eager",
+        "oracle_gain_ms": 6.023911557742244,
+        "oracle_gain_ttft_ms": 8.85907147955746,
+        "ewma_adm_gain_ms": 0.5837888801833291,
+        "ewma_adm_gain_ttft_ms": 0.734861979917568,
+        "aa_p95_load_delay_ms": 0.2952101563191265,
+        "aa_p95_ttft_mean_ms": 2.7674650500966536,
+        "load_ms": 22.575877000235778,
+        "load_over_step": 0.744511980884867,
+        "lru_load_delay_ms": 20.291619556707026,
+        "captured_share": 0.09691192750547828,
+        "oracle_above_noise": true
+      },
+      {
+        "config": "M32x8-eager",
+        "cls": "M",
+        "lib": 32,
+        "slots": 8,
+        "mode": "eager",
+        "oracle_gain_ms": 0.459050791136387,
+        "oracle_gain_ttft_ms": 2.3042770703902953,
+        "ewma_adm_gain_ms": 0.06824624413746871,
+        "ewma_adm_gain_ttft_ms": 0.12066250936313239,
+        "aa_p95_load_delay_ms": 0.306737474991456,
+        "aa_p95_ttft_mean_ms": 1.9057502501385297,
+        "load_ms": 10.965522999867972,
+        "load_over_step": 0.36550948350450446,
+        "lru_load_delay_ms": 16.670437541673117,
+        "captured_share": 0.148668176714224,
+        "oracle_above_noise": true
+      },
+      {
+        "config": "M64x16-eager",
+        "cls": "M",
+        "lib": 64,
+        "slots": 16,
+        "mode": "eager",
+        "oracle_gain_ms": 2.167206540653117,
+        "oracle_gain_ttft_ms": 2.4373842059885042,
+        "ewma_adm_gain_ms": 0.029236436204291394,
+        "ewma_adm_gain_ttft_ms": -0.3189268981522062,
+        "aa_p95_load_delay_ms": 0.5348561678682477,
+        "aa_p95_ttft_mean_ms": 1.5387671962854022,
+        "load_ms": 11.423875998843869,
+        "load_over_step": 0.37165261154453505,
+        "lru_load_delay_ms": 17.151770519729695,
+        "captured_share": 0.013490378353823442,
+        "oracle_above_noise": true
+      },
+      {
+        "config": "M8x2-eager",
+        "cls": "M",
+        "lib": 8,
+        "slots": 2,
+        "mode": "eager",
+        "oracle_gain_ms": 2.82189023153448,
+        "oracle_gain_ttft_ms": 4.199078837426438,
+        "ewma_adm_gain_ms": 0.15440269566760279,
+        "ewma_adm_gain_ttft_ms": 0.19899989490568615,
+        "aa_p95_load_delay_ms": 0.2375237076922656,
+        "aa_p95_ttft_mean_ms": 1.9940080220178764,
+        "load_ms": 11.037885500627453,
+        "load_over_step": 0.36550596239486205,
+        "lru_load_delay_ms": 10.424893115463984,
+        "captured_share": 0.05471605307044212,
+        "oracle_above_noise": true
+      },
+      {
+        "config": "S32x8-eager",
+        "cls": "S",
+        "lib": 32,
+        "slots": 8,
+        "mode": "eager",
+        "oracle_gain_ms": -0.12305322012935171,
+        "oracle_gain_ttft_ms": 0.4379150774892544,
+        "ewma_adm_gain_ms": 0.007539687311877152,
+        "ewma_adm_gain_ttft_ms": -0.11799669877559893,
+        "aa_p95_load_delay_ms": 0.34621393685578283,
+        "aa_p95_ttft_mean_ms": 0.9348649745917736,
+        "load_ms": 4.04387350044999,
+        "load_over_step": 0.1390685127470617,
+        "lru_load_delay_ms": 8.428359925022374,
+        "captured_share": NaN,
+        "oracle_above_noise": false
+      },
+      {
+        "config": "S64x16-eager",
+        "cls": "S",
+        "lib": 64,
+        "slots": 16,
+        "mode": "eager",
+        "oracle_gain_ms": 0.43170844781419593,
+        "oracle_gain_ttft_ms": 0.09607867140834614,
+        "ewma_adm_gain_ms": -0.07293842383304439,
+        "ewma_adm_gain_ttft_ms": -0.41968103223024755,
+        "aa_p95_load_delay_ms": 0.0742043980062086,
+        "aa_p95_ttft_mean_ms": 1.9871384387250437,
+        "load_ms": 4.457240999727219,
+        "load_over_step": 0.15019069682088054,
+        "lru_load_delay_ms": 8.096365293037014,
+        "captured_share": -0.1689529686119011,
+        "oracle_above_noise": true
+      },
+      {
+        "config": "S8x2-eager",
+        "cls": "S",
+        "lib": 8,
+        "slots": 2,
+        "mode": "eager",
+        "oracle_gain_ms": 1.1141542937069309,
+        "oracle_gain_ttft_ms": 2.4731867898082527,
+        "ewma_adm_gain_ms": 0.1235637795750375,
+        "ewma_adm_gain_ttft_ms": 0.47146236817666676,
+        "aa_p95_load_delay_ms": 0.4957042624765562,
+        "aa_p95_ttft_mean_ms": 4.905734152856098,
+        "load_ms": 4.129381999518955,
+        "load_over_step": 0.14050705012991202,
+        "lru_load_delay_ms": 3.7362862627985853,
+        "captured_share": 0.11090365156151338,
+        "oracle_above_noise": true
+      }
+    ],
+    "target_regime_rule": "largest median oracle gain in load delay whose gain exceeds that configuration's A/A 95th percentile; ties \u2192 smaller library"
+  }
+}

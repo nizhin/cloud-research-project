@@ -1,0 +1,145 @@
+{
+  "smoke": {
+    "created_utc": "20261208T025141Z",
+    "replays": [
+      {
+        "id": "smoke/S8x2-eager/drift_abrupt/s0/LogReg+idle/r0",
+        "phase": "smoke",
+        "config": "S8x2-eager",
+        "scenario": "drift_abrupt",
+        "seed": 0,
+        "policy": "LogReg+idle",
+        "repeat": 0,
+        "level": "moderate"
+      },
+      {
+        "id": "smoke/S8x2-eager/drift_abrupt/s0/EWMA+admission/r0",
+        "phase": "smoke",
+        "config": "S8x2-eager",
+        "scenario": "drift_abrupt",
+        "seed": 0,
+        "policy": "EWMA+admission",
+        "repeat": 0,
+        "level": "moderate"
+      },
+      {
+        "id": "smoke/S8x2-eager/drift_abrupt/s0/Oracle+admission/r0",
+        "phase": "smoke",
+        "config": "S8x2-eager",
+        "scenario": "drift_abrupt",
+        "seed": 0,
+        "policy": "Oracle+admission",
+        "repeat": 0,
+        "level": "moderate"
+      },
+      {
+        "id": "smoke/S8x2-eager/drift_abrupt/s0/LRU/r0",
+        "phase": "smoke",
+        "config": "S8x2-eager",
+        "scenario": "drift_abrupt",
+        "seed": 0,
+        "policy": "LRU",
+        "repeat": 0,
+        "level": "moderate"
+      },
+      {
+        "id": "smoke/S8x2-eager/skewed_steady@x1.5/s0/LRU/r0",
+        "phase": "smoke",
+        "config": "S8x2-eager",
+        "scenario": "skewed_steady@x1.5",
+        "seed": 0,
+        "policy": "LRU",
+        "repeat": 0,
+        "level": 1.5,
+        "kind": "slo",
+        "rate_frac": 1.5
+      },
+      {
+        "id": "smoke/S8x2-eager/drift_abrupt/s0/LogReg+admission/r0",
+        "phase": "smoke",
+        "config": "S8x2-eager",
+        "scenario": "drift_abrupt",
+        "seed": 0,
+        "policy": "LogReg+admission",
+        "repeat": 0,
+        "level": "moderate"
+      },
+      {
+        "id": "smoke/S8x2-eager/drift_abrupt/s0/EWMA+R1/r0",
+        "phase": "smoke",
+        "config": "S8x2-eager",
+        "scenario": "drift_abrupt",
+        "seed": 0,
+        "policy": "EWMA+R1",
+        "repeat": 0,
+        "level": "moderate"
+      },
+      {
+        "id": "smoke/S8x2-eager/skewed_steady@x0.5/s0/Oracle+admission/r0",
+        "phase": "smoke",
+        "config": "S8x2-eager",
+        "scenario": "skewed_steady@x0.5",
+        "seed": 0,
+        "policy": "Oracle+admission",
+        "repeat": 0,
+        "level": 0.5,
+        "kind": "slo",
+        "rate_frac": 0.5
+      },
+      {
+        "id": "smoke/S8x2-eager/drift_abrupt/s0/LRU/r1",
+        "phase": "smoke",
+        "config": "S8x2-eager",
+        "scenario": "drift_abrupt",
+        "seed": 0,
+        "policy": "LRU",
+        "repeat": 1,
+        "level": "moderate"
+      },
+      {
+        "id": "smoke/S8x2-eager/drift_abrupt/s0/Freq-retain/r0",
+        "phase": "smoke",
+        "config": "S8x2-eager",
+        "scenario": "drift_abrupt",
+        "seed": 0,
+        "policy": "Freq-retain",
+        "repeat": 0,
+        "level": "moderate"
+      },
+      {
+        "id": "smoke/S8x2-eager/skewed_steady@x1.5/s0/Oracle+admission/r0",
+        "phase": "smoke",
+        "config": "S8x2-eager",
+        "scenario": "skewed_steady@x1.5",
+        "seed": 0,
+        "policy": "Oracle+admission",
+        "repeat": 0,
+        "level": 1.5,
+        "kind": "slo",
+        "rate_frac": 1.5
+      },
+      {
+        "id": "smoke/S8x2-eager/drift_abrupt/s0/Markov+admission/r0",
+        "phase": "smoke",
+        "config": "S8x2-eager",
+        "scenario": "drift_abrupt",
+        "seed": 0,
+        "policy": "Markov+admission",
+        "repeat": 0,
+        "level": "moderate"
+      },
+      {
+        "id": "smoke/S8x2-eager/skewed_steady@x0.5/s0/LRU/r0",
+        "phase": "smoke",
+        "config": "S8x2-eager",
+        "scenario": "skewed_steady@x0.5",
+        "seed": 0,
+        "policy": "LRU",
+        "repeat": 0,
+        "level": 0.5,
+        "kind": "slo",
+        "rate_frac": 0.5
+      }
+    ]
+  }
+}

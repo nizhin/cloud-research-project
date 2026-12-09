@@ -1,0 +1,603 @@
+{
+  "config": "L64x8-eager",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "id": "L64x8-eager",
+  "cls": "L",
+  "lib": 64,
+  "slots": 8,
+  "mode": "eager",
+  "rank": 64,
+  "load_ms": 22.650988496025093,
+  "load_ms_ci95": [
+    22.114892999525182,
+    23.206887999549508
+  ],
+  "activation_host_ms": 22.067106499889633,
+  "activation_cuda_ms": 22.143232345581055,
+  "overhead_ms": 0.21421200290205888,
+  "decode_step_ms": 31.23779750239919,
+  "ttft_demand_ms": 56.9480564990954,
+  "ttft_prefetch_ms": 34.52208650196553,
+  "diag_checks": [
+    {
+      "check": "priming gives LRU order [S, 1..S-1]",
+      "passed": true
+    },
+    {
+      "check": "forced miss evicts adapter 8 (the LRU)",
+      "passed": true
+    },
+    {
+      "check": "repeat request is a GPU hit",
+      "passed": true
+    },
+    {
+      "check": "GPU never above max_loras",
+      "passed": true
+    },
+    {
+      "check": "diagnostic: no CPU/disk reloads",
+      "passed": true
+    }
+  ],
+  "diag_pairs": [
+    {
+      "config": "L64x8-eager",
+      "trial": 0,
+      "arm": "demand",
+      "ttft_ms": 55.96065799909411,
+      "decode_step_ms": 31.079338004929014,
+      "prefetch_control_ms": NaN,
+      "activation_host_ms": 21.701410994865,
+      "activation_cuda_ms": 21.777280807495117,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 0,
+      "arm": "prefetch",
+      "ttft_ms": 34.008593000180554,
+      "decode_step_ms": 30.411662999540567,
+      "prefetch_control_ms": 22.31989499705378,
+      "activation_host_ms": 22.07710199581925,
+      "activation_cuda_ms": 22.111072540283203,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 1,
+      "arm": "prefetch",
+      "ttft_ms": 35.03094700135989,
+      "decode_step_ms": 30.836878999252804,
+      "prefetch_control_ms": 22.342860997014213,
+      "activation_host_ms": 22.008995998476166,
+      "activation_cuda_ms": 22.077375411987305,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 1,
+      "arm": "demand",
+      "ttft_ms": 56.716858001891524,
+      "decode_step_ms": 31.614918996638153,
+      "prefetch_control_ms": NaN,
+      "activation_host_ms": 21.83764300571056,
+      "activation_cuda_ms": 21.924320220947266,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 2,
+      "arm": "demand",
+      "ttft_ms": 56.826878993888386,
+      "decode_step_ms": 31.65537900349591,
+      "prefetch_control_ms": NaN,
+      "activation_host_ms": 22.14823800022714,
+      "activation_cuda_ms": 22.24835205078125,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 2,
+      "arm": "prefetch",
+      "ttft_ms": 35.249219996330794,
+      "decode_step_ms": 31.337455002358183,
+      "prefetch_control_ms": 22.101727001427207,
+      "activation_host_ms": 21.869904005143326,
+      "activation_cuda_ms": 21.87398338317871,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 3,
+      "arm": "prefetch",
+      "ttft_ms": 35.27609000593657,
+      "decode_step_ms": 31.43609600374475,
+      "prefetch_control_ms": 23.233553998579737,
+      "activation_host_ms": 23.033771001792047,
+      "activation_cuda_ms": 22.7728328704834,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 3,
+      "arm": "demand",
+      "ttft_ms": 58.91101300221635,
+      "decode_step_ms": 31.403676999616437,
+      "prefetch_control_ms": NaN,
+      "activation_host_ms": 22.264359002292622,
+      "activation_cuda_ms": 22.326143264770508,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 4,
+      "arm": "prefetch",
+      "ttft_ms": 34.18653600238031,
+      "decode_step_ms": 31.332206002844032,
+      "prefetch_control_ms": 22.542202998010907,
+      "activation_host_ms": 22.34326100006001,
+      "activation_cuda_ms": 22.36476707458496,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 4,
+      "arm": "demand",
+      "ttft_ms": 59.027218994742725,
+      "decode_step_ms": 31.63676099939039,
+      "prefetch_control_ms": NaN,
+      "activation_host_ms": 22.56620000116527,
+      "activation_cuda_ms": 22.63599967956543,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 5,
+      "arm": "prefetch",
+      "ttft_ms": 34.9418429977959,
+      "decode_step_ms": 31.233608999173157,
+      "prefetch_control_ms": 21.871672994166147,
+      "activation_host_ms": 21.668370995030273,
+      "activation_cuda_ms": 21.674528121948242,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 5,
+      "arm": "demand",
+      "ttft_ms": 57.89087100129109,
+      "decode_step_ms": 31.25737600203138,
+      "prefetch_control_ms": NaN,
+      "activation_host_ms": 21.935024997219443,
+      "activation_cuda_ms": 22.006431579589844,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 6,
+      "arm": "demand",
+      "ttft_ms": 59.1399730037665,
+      "decode_step_ms": 31.23520600638585,
+      "prefetch_control_ms": NaN,
+      "activation_host_ms": 23.57253700029105,
+      "activation_cuda_ms": 23.64579200744629,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 6,
+      "arm": "prefetch",
+      "ttft_ms": 34.08919600042282,
+      "decode_step_ms": 31.462258004467003,
+      "prefetch_control_ms": 22.421904002840165,
+      "activation_host_ms": 22.224011001526378,
+      "activation_cuda_ms": 22.252832412719727,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 7,
+      "arm": "prefetch",
+      "ttft_ms": 34.57167200394906,
+      "decode_step_ms": 31.349536999186967,
+      "prefetch_control_ms": 22.492342999612447,
+      "activation_host_ms": 22.312260000035167,
+      "activation_cuda_ms": 22.138816833496094,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 7,
+      "arm": "demand",
+      "ttft_ms": 58.027227998536546,
+      "decode_step_ms": 31.06728300190298,
+      "prefetch_control_ms": NaN,
+      "activation_host_ms": 22.37364000029629,
+      "activation_cuda_ms": 22.440832138061523,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 8,
+      "arm": "prefetch",
+      "ttft_ms": 34.472500999982,
+      "decode_step_ms": 30.908330001693685,
+      "prefetch_control_ms": 22.299402000498958,
+      "activation_host_ms": 22.06885899795452,
+      "activation_cuda_ms": 22.108768463134766,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 8,
+      "arm": "demand",
+      "ttft_ms": 56.2042309975368,
+      "decode_step_ms": 32.40553000068758,
+      "prefetch_control_ms": NaN,
+      "activation_host_ms": 21.346816996810958,
+      "activation_cuda_ms": 21.425216674804688,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 9,
+      "arm": "prefetch",
+      "ttft_ms": 34.70299699984025,
+      "decode_step_ms": 31.48892700119177,
+      "prefetch_control_ms": 22.255319003306795,
+      "activation_host_ms": 22.047487000236288,
+      "activation_cuda_ms": 22.059968948364258,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 9,
+      "arm": "demand",
+      "ttft_ms": 56.99733200162882,
+      "decode_step_ms": 31.240388998412527,
+      "prefetch_control_ms": NaN,
+      "activation_host_ms": 21.951995004201308,
+      "activation_cuda_ms": 22.005088806152344,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 10,
+      "arm": "prefetch",
+      "ttft_ms": 34.88983499846654,
+      "decode_step_ms": 31.166974004008807,
+      "prefetch_control_ms": 22.730846001650207,
+      "activation_host_ms": 22.548943001311272,
+      "activation_cuda_ms": 22.551647186279297,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 10,
+      "arm": "demand",
+      "ttft_ms": 56.70548699708888,
+      "decode_step_ms": 31.334874998719897,
+      "prefetch_control_ms": NaN,
+      "activation_host_ms": 21.87498300190782,
+      "activation_cuda_ms": 21.941120147705078,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 11,
+      "arm": "demand",
+      "ttft_ms": 57.65678600437241,
+      "decode_step_ms": 31.34984500502469,
+      "prefetch_control_ms": NaN,
+      "activation_host_ms": 22.166852999362163,
+      "activation_cuda_ms": 22.23721694946289,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 11,
+      "arm": "prefetch",
+      "ttft_ms": 34.19745900464477,
+      "decode_step_ms": 30.891369002347346,
+      "prefetch_control_ms": 23.396590004267637,
+      "activation_host_ms": 23.094305994163733,
+      "activation_cuda_ms": 23.135616302490234,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 12,
+      "arm": "demand",
+      "ttft_ms": 56.92443199950503,
+      "decode_step_ms": 31.10735199879855,
+      "prefetch_control_ms": NaN,
+      "activation_host_ms": 22.356261004460976,
+      "activation_cuda_ms": 22.4204158782959,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 12,
+      "arm": "prefetch",
+      "ttft_ms": 34.646710999368224,
+      "decode_step_ms": 31.050767000124324,
+      "prefetch_control_ms": 22.28579000075115,
+      "activation_host_ms": 22.03344599547563,
+      "activation_cuda_ms": 22.097408294677734,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 13,
+      "arm": "prefetch",
+      "ttft_ms": 34.885811001004186,
+      "decode_step_ms": 31.653723999625072,
+      "prefetch_control_ms": 22.727855000994168,
+      "activation_host_ms": 22.337449998303782,
+      "activation_cuda_ms": 22.347103118896484,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 13,
+      "arm": "demand",
+      "ttft_ms": 57.663446001242846,
+      "decode_step_ms": 31.138302001636475,
+      "prefetch_control_ms": NaN,
+      "activation_host_ms": 22.208708003745414,
+      "activation_cuda_ms": 22.28486442565918,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 14,
+      "arm": "prefetch",
+      "ttft_ms": 33.96039200015366,
+      "decode_step_ms": 31.148193003900815,
+      "prefetch_control_ms": 22.71210499748122,
+      "activation_host_ms": 22.510082002554554,
+      "activation_cuda_ms": 22.541215896606445,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 14,
+      "arm": "demand",
+      "ttft_ms": 56.97168099868577,
+      "decode_step_ms": 31.26169399911305,
+      "prefetch_control_ms": NaN,
+      "activation_host_ms": 22.063001000788063,
+      "activation_cuda_ms": 22.13920021057129,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 15,
+      "arm": "prefetch",
+      "ttft_ms": 34.25172599963844,
+      "decode_step_ms": 31.65713899943512,
+      "prefetch_control_ms": 22.1799880018807,
+      "activation_host_ms": 22.00330600317102,
+      "activation_cuda_ms": 22.01523208618164,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 15,
+      "arm": "demand",
+      "ttft_ms": 57.654213000205345,
+      "decode_step_ms": 31.136623001657426,
+      "prefetch_control_ms": NaN,
+      "activation_host_ms": 22.496284000226296,
+      "activation_cuda_ms": 22.568832397460938,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 16,
+      "arm": "demand",
+      "ttft_ms": 56.020157993771136,
+      "decode_step_ms": 31.064577000506688,
+      "prefetch_control_ms": NaN,
+      "activation_host_ms": 21.930565002548974,
+      "activation_cuda_ms": 22.004928588867188,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 16,
+      "arm": "prefetch",
+      "ttft_ms": 34.80114800186129,
+      "decode_step_ms": 31.202502999803983,
+      "prefetch_control_ms": 22.37308999610832,
+      "activation_host_ms": 22.052066000469495,
+      "activation_cuda_ms": 22.094207763671875,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 17,
+      "arm": "prefetch",
+      "ttft_ms": 34.23493599984795,
+      "decode_step_ms": 31.111602002056316,
+      "prefetch_control_ms": 22.36482099397108,
+      "activation_host_ms": 22.106417003669776,
+      "activation_cuda_ms": 21.96735954284668,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 17,
+      "arm": "demand",
+      "ttft_ms": 56.8721289964742,
+      "decode_step_ms": 31.189872999675572,
+      "prefetch_control_ms": NaN,
+      "activation_host_ms": 21.90403400163632,
+      "activation_cuda_ms": 21.956512451171875,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 18,
+      "arm": "prefetch",
+      "ttft_ms": 33.88813100173138,
+      "decode_step_ms": 30.941848999646027,
+      "prefetch_control_ms": 22.44944700214546,
+      "activation_host_ms": 22.258554003201425,
+      "activation_cuda_ms": 22.277280807495117,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 18,
+      "arm": "demand",
+      "ttft_ms": 56.55291499715531,
+      "decode_step_ms": 31.208863001666032,
+      "prefetch_control_ms": NaN,
+      "activation_host_ms": 22.048605998861603,
+      "activation_cuda_ms": 22.1212158203125,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 19,
+      "arm": "prefetch",
+      "ttft_ms": 34.3517770015751,
+      "decode_step_ms": 31.26410899858456,
+      "prefetch_control_ms": 22.577544004889205,
+      "activation_host_ms": 22.356952002155595,
+      "activation_cuda_ms": 22.390207290649414,
+      "cpu_reloads": 0
+    },
+    {
+      "config": "L64x8-eager",
+      "trial": 19,
+      "arm": "demand",
+      "ttft_ms": 56.75117300415877,
+      "decode_step_ms": 31.52471700013848,
+      "prefetch_control_ms": NaN,
+      "activation_host_ms": 22.071211998991203,
+      "activation_cuda_ms": 22.14726448059082,
+      "cpu_reloads": 0
+    }
+  ],
+  "load_over_step": 0.7251147746343322,
+  "source": "measured",
+  "knee_rate": 2.0,
+  "unloaded_ttft_ms": 31.934243001160212,
+  "knee_inside_probed_range": true,
+  "step_ms": 34.04991676680129,
+  "probe": [
+    {
+      "config": "L64x8-eager",
+      "rate": 0.5,
+      "requests": 13,
+      "ttft_p50_ms": 59.9813415748347,
+      "ttft_p95_ms": 75.64324424350886,
+      "step_ms_mean": 33.8695583524396,
+      "activation_ms_median": 22.112876999017317,
+      "demand_per100": 84.61538461538461,
+      "load_delay_ms_per_req": 20.42232892339458,
+      "unloaded_ttft_ms": 31.934243001160212
+    },
+    {
+      "config": "L64x8-eager",
+      "rate": 1.0,
+      "requests": 24,
+      "ttft_p50_ms": 58.16742667938768,
+      "ttft_p95_ms": 102.6496937247567,
+      "step_ms_mean": 33.87973416677254,
+      "activation_ms_median": 21.88296399981482,
+      "demand_per100": 87.5,
+      "load_delay_ms_per_req": 29.239142792903294,
+      "unloaded_ttft_ms": 31.934243001160212
+    },
+    {
+      "config": "L64x8-eager",
+      "rate": 1.5,
+      "requests": 35,
+      "ttft_p50_ms": 58.880880295874235,
+      "ttft_p95_ms": 82.85993343981664,
+      "step_ms_mean": 33.70713503371311,
+      "activation_ms_median": 22.04377599991858,
+      "demand_per100": 77.14285714285714,
+      "load_delay_ms_per_req": 29.67950588437296,
+      "unloaded_ttft_ms": 31.934243001160212
+    },
+    {
+      "config": "L64x8-eager",
+      "rate": 2.0,
+      "requests": 46,
+      "ttft_p50_ms": 61.40502423280103,
+      "ttft_p95_ms": 97.34941930255347,
+      "step_ms_mean": 34.04991676680129,
+      "activation_ms_median": 22.01845499803312,
+      "demand_per100": 84.78260869565217,
+      "load_delay_ms_per_req": 40.31416080413138,
+      "unloaded_ttft_ms": 31.934243001160212
+    },
+    {
+      "config": "L64x8-eager",
+      "rate": 3.0,
+      "requests": 67,
+      "ttft_p50_ms": 69.44509841112546,
+      "ttft_p95_ms": 101.296283305766,
+      "step_ms_mean": 34.776446481973764,
+      "activation_ms_median": 21.969295004964806,
+      "demand_per100": 88.05970149253731,
+      "load_delay_ms_per_req": 58.803692476566766,
+      "unloaded_ttft_ms": 31.934243001160212
+    },
+    {
+      "config": "L64x8-eager",
+      "rate": 4.0,
+      "requests": 88,
+      "ttft_p50_ms": 76.79333581660863,
+      "ttft_p95_ms": 110.19590976658844,
+      "step_ms_mean": 35.527986945909014,
+      "activation_ms_median": 21.74312699935399,
+      "demand_per100": 92.04545454545455,
+      "load_delay_ms_per_req": 68.64930178479963,
+      "unloaded_ttft_ms": 31.934243001160212
+    },
+    {
+      "config": "L64x8-eager",
+      "rate": 6.0,
+      "requests": 130,
+      "ttft_p50_ms": 78.64284779218522,
+      "ttft_p95_ms": 193.35144651569743,
+      "step_ms_mean": 38.3204506905387,
+      "activation_ms_median": 21.829037999850698,
+      "demand_per100": 104.61538461538461,
+      "load_delay_ms_per_req": 117.81814410015403,
+      "unloaded_ttft_ms": 31.934243001160212
+    },
+    {
+      "config": "L64x8-eager",
+      "rate": 8.0,
+      "requests": 171,
+      "ttft_p50_ms": 81.80915802287103,
+      "ttft_p95_ms": 479.6613991789367,
+      "step_ms_mean": 40.402424766967215,
+      "activation_ms_median": 21.77382099762326,
+      "demand_per100": 107.01754385964912,
+      "load_delay_ms_per_req": 165.35569042072404,
+      "unloaded_ttft_ms": 31.934243001160212
+    },
+    {
+      "config": "L64x8-eager",
+      "rate": 12.0,
+      "requests": 254,
+      "ttft_p50_ms": 1190.4714631729921,
+      "ttft_p95_ms": 2145.0078516281924,
+      "step_ms_mean": 50.01553390627941,
+      "activation_ms_median": 21.71309199911775,
+      "demand_per100": 134.64566929133858,
+      "load_delay_ms_per_req": 625.0865596632038,
+      "unloaded_ttft_ms": 31.934243001160212
+    }
+  ],
+  "calibrated_utc": "20261208T135132Z",
+  "calibration_s": 205
+}

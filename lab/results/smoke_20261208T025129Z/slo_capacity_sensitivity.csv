@@ -1,0 +1,7 @@
+config,policy,slo_factor,capacity_req_s,capacity_interpolated,where
+S8x2-eager,LRU,2.0,1.0,1.0167629869909889,within
+S8x2-eager,LRU,2.5,1.0,1.0924669390556292,within
+S8x2-eager,LRU,3.0,1.0,1.1681708911202695,within
+S8x2-eager,Oracle+admission,2.0,1.0,1.0242119590724903,within
+S8x2-eager,Oracle+admission,2.5,1.0,1.1008326680350662,within
+S8x2-eager,Oracle+admission,3.0,1.0,1.177453376997642,within

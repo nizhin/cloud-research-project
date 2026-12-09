@@ -1,0 +1,61 @@
+{
+  "gpu_policies": [
+    "LRU",
+    "Freq-retain",
+    "EWMA+R1",
+    "EWMA+admission",
+    "Markov+idle",
+    "Oracle+admission"
+  ],
+  "best_learned": "Markov+idle",
+  "best_learned_predictor": "Markov",
+  "best_learned_admission": "Markov+admission",
+  "phase2_policies": [
+    "LRU",
+    "EWMA+admission",
+    "Oracle+admission"
+  ],
+  "phase2_naive_config": "S8x2-eager",
+  "phase4_policies": [
+    "LRU",
+    "Markov+admission",
+    "EWMA+R1",
+    "Oracle+admission"
+  ],
+  "phase5_policies": [
+    "LRU",
+    "EWMA+admission",
+    "Markov+idle",
+    "Oracle+admission"
+  ],
+  "phase5_idle_policies": [
+    "LRU",
+    "EWMA+idle",
+    "Markov+idle"
+  ],
+  "scores_d_units": {
+    "EWMA": 0.6338,
+    "EWMA+R1": 0.0608,
+    "EWMA+admission": -0.0025,
+    "EWMA+idle": -0.0063,
+    "Freq-retain": -0.0099,
+    "LogReg": 0.9583,
+    "LogReg+R1": 0.1931,
+    "LogReg+admission": 0.0001,
+    "LogReg+idle": 0.0033,
+    "Markov": 0.6698,
+    "Markov+R1": 0.0808,
+    "Markov+admission": -0.0033,
+    "Markov+idle": -0.0071,
+    "Oracle": 0.9125,
+    "Oracle+R1": -0.3424,
+    "Oracle+admission": -0.3525,
+    "Oracle+idle": -0.5804
+  },
+  "why": {
+    "fixed": "LRU baseline, Freq-retain (popularity without prediction), EWMA+R1 (midterm ablation), EWMA+admission (cost rule), Oracle+admission (headroom)",
+    "best_learned": "Markov+idle: lowest mean simulated \u0394 load delay vs LRU (in load units) among Markov/LogReg \u00d7 rules, over 9 configurations and 7 scenarios"
+  },
+  "selected_utc": "20261208T041200Z",
+  "scope": "full"
+}

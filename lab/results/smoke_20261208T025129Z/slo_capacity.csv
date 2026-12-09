@@ -1,0 +1,3 @@
+phase,config,policy,slo_ms,capacity_req_s,capacity_interpolated,where,lowest_rate,highest_rate,gain_vs_LRU_pct
+smoke,S8x2-eager,LRU,64.597133999996,1.0,1.0167629869909889,within,1.0,3.0,0.0
+smoke,S8x2-eager,Oracle+admission,64.597133999996,1.0,1.0242119590724903,within,1.0,3.0,0.7326163694791665

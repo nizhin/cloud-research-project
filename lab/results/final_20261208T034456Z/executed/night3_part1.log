@@ -1,0 +1,667 @@
+Input Notebook:  lora_cache.ipynb
+Output Notebook: out/night3_1.ipynb
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+Executing notebook with kernel: python3
+Executing Cell 1---------------------------------------
+Ending Cell 1------------------------------------------
+Executing Cell 2---------------------------------------
+Ending Cell 2------------------------------------------
+Executing Cell 3---------------------------------------
+Ending Cell 3------------------------------------------
+Executing Cell 4---------------------------------------
+Ending Cell 4------------------------------------------
+Executing Cell 5---------------------------------------
+Workspace : /home/theoh/lora_cache_lab
+This run  : /home/theoh/lora_cache_lab/results/final_20261208T034456Z (resuming)
+Preset    : night3 | python 3.12.16
+
+Ending Cell 5------------------------------------------
+Executing Cell 6---------------------------------------
+Ending Cell 6------------------------------------------
+Executing Cell 7---------------------------------------
+Ending Cell 7------------------------------------------
+Executing Cell 8---------------------------------------
+Ending Cell 8------------------------------------------
+Executing Cell 9---------------------------------------
+Pinned-memory decision: pinned ×1.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation
+     2 MB: pageable   0.17 ms, pinned   0.13 ms (×1.29)
+    37 MB: pageable   2.40 ms, pinned   1.41 ms (×1.70)
+   148 MB: pageable   9.63 ms, pinned   5.47 ms (×1.76)
+GPU NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88 | WSL kernel 6.18.58.1-microsoft-standard-WSL2 | .wslconfig memory 24GB | RAM 23.5 GiB | vLLM 0.32.0, torch 2.13.0
+
+Ending Cell 9------------------------------------------
+Executing Cell 10--------------------------------------
+Ending Cell 10-----------------------------------------
+Executing Cell 11--------------------------------------
+Note: the notebook file changed since this run started (allowed; recorded in run.notebook_history).
+config.json written (59 experiment keys); 9 grid configurations: ['S8x2-eager', 'S32x8-eager', 'S64x16-eager', 'M8x2-eager', 'M32x8-eager', 'M64x16-eager', 'L8x2-eager', 'L32x8-eager', 'L64x16-eager']
+
+Ending Cell 11-----------------------------------------
+Executing Cell 12--------------------------------------
+Ending Cell 12-----------------------------------------
+Executing Cell 13--------------------------------------
+S8x2-eager     (measured): knee 2.0 req/s, moderate 1.4 req/s, load 4.1 ms, step 30.5 ms
+S32x8-eager    (measured): knee 12.0 req/s, moderate 8.4 req/s, load 4.0 ms, step 31.8 ms
+S64x16-eager   (measured): knee 16.0 req/s, moderate 11.2 req/s, load 4.5 ms, step 32.6 ms
+M8x2-eager     (measured): knee 2.0 req/s, moderate 1.4 req/s, load 11.0 ms, step 33.0 ms
+M32x8-eager    (measured): knee 8.0 req/s, moderate 5.6 req/s, load 11.0 ms, step 34.4 ms
+M64x16-eager   (measured): knee 12.0 req/s, moderate 8.4 req/s, load 11.4 ms, step 36.4 ms
+L8x2-eager     (measured): knee 2.0 req/s, moderate 1.4 req/s, load 22.6 ms, step 33.2 ms
+L32x8-eager    (measured): knee 2.0 req/s, moderate 1.4 req/s, load 22.6 ms, step 32.2 ms
+L64x16-eager   (measured): knee 2.0 req/s, moderate 1.4 req/s, load 22.4 ms, step 33.3 ms
+
+Ending Cell 13-----------------------------------------
+Executing Cell 14--------------------------------------
+Ending Cell 14-----------------------------------------
+Executing Cell 15--------------------------------------
+/home/theoh/work/cloud-research-project/.venv/lib/python3.12/site-packages/tqdm/auto.py:21: TqdmWarning: IProgress not found. Please update jupyter and ipywidgets. See https://ipywidgets.readthedocs.io/en/stable/user_install.html
+  from .autonotebook import tqdm as notebook_tqdm
+
+Expected payload per adapter: {'S': '2.18 MB', 'M': '36.93 MB', 'L': '147.72 MB'}
+class S: rank 8, 2 modules, 64 adapters (0 built, 64 reused) in 0 s; formula 2.18 MB, file 2.19 MB → size check passed
+class M: rank 16, 7 modules, 64 adapters (0 built, 64 reused) in 0 s; formula 36.93 MB, file 36.98 MB → size check passed
+class L: rank 64, 7 modules, 64 adapters (0 built, 64 reused) in 0 s; formula 147.72 MB, file 147.77 MB → size check passed
+Adapter cache on disk: 12.0 GB in /home/theoh/lora_cache_lab/adapters
+
+Ending Cell 15-----------------------------------------
+Executing Cell 16--------------------------------------
+Ending Cell 16-----------------------------------------
+Executing Cell 17--------------------------------------
+Ending Cell 17-----------------------------------------
+Executing Cell 18--------------------------------------
+Ending Cell 18-----------------------------------------
+Executing Cell 19--------------------------------------
+Azure 2021: 1,980,951 invocations, 424 functions; per library size: {8: {'candidate_windows': 3451, 'min_per_function': 3, 'usable': True}, 32: {'candidate_windows': 1358, 'min_per_function': 1, 'usable': True}, 64: {'candidate_windows': 0, 'min_per_function': 1, 'usable': False}}
+
+Ending Cell 19-----------------------------------------
+Executing Cell 20--------------------------------------
+Ending Cell 20-----------------------------------------
+Executing Cell 21--------------------------------------
+Ending Cell 21-----------------------------------------
+Executing Cell 22--------------------------------------
+Ending Cell 22-----------------------------------------
+Executing Cell 23--------------------------------------
+saved figure: figures/figW_traces_8.png
+
+saved figure: figures/figW_traces_32.png
+
+saved figure: figures/figW_traces_64.png
+
+               requests               top_adapter_share                \
+library              8      32     64                8      32     64   
+scenario                                                                
+azure_2021         73.0  503.0    NaN             0.438  0.394    NaN   
+drift_abrupt       87.0  512.0  681.0             0.264  0.180  0.170   
+drift_gradual      87.0  512.0  681.0             0.253  0.189  0.169   
+skewed_bursty      66.0  449.0  844.0             0.409  0.372  0.294   
+skewed_local       87.0  512.0  681.0             0.264  0.160  0.093   
+skewed_steady      87.0  512.0  681.0             0.414  0.375  0.300   
+uniform_steady     87.0  512.0  681.0             0.161  0.051  0.029   
+
+               distinct_adapters              
+library                       8     32    64  
+scenario                                      
+azure_2021                   7.0  32.0   NaN  
+drift_abrupt                 8.0  32.0  63.0  
+drift_gradual                8.0  32.0  62.0  
+skewed_bursty                8.0  30.0  61.0  
+skewed_local                 8.0  32.0  63.0  
+skewed_steady                8.0  31.0  61.0  
+uniform_steady               8.0  32.0  64.0  
+Ending Cell 23-----------------------------------------
+Executing Cell 24--------------------------------------
+Ending Cell 24-----------------------------------------
+Executing Cell 25--------------------------------------
+Ending Cell 25-----------------------------------------
+Executing Cell 26--------------------------------------
+Ending Cell 26-----------------------------------------
+Executing Cell 27--------------------------------------
+LogReg per-tick update: median 0.36 ms, max 0.77 ms (tick = 250 ms)
+All predictor unit checks passed (Markov mean P(prev+1) on cycle 0.9 = 0.83; uniform traffic: mean P gap 0.023, log-loss Markov 0.792 vs EWMA 0.928). The held-out log-loss check runs after tuning (5.2).
+
+Ending Cell 27-----------------------------------------
+Executing Cell 28--------------------------------------
+Ending Cell 28-----------------------------------------
+Executing Cell 29--------------------------------------
+Ending Cell 29-----------------------------------------
+Executing Cell 30--------------------------------------
+Ending Cell 30-----------------------------------------
+Executing Cell 31--------------------------------------
+All execution-rule unit checks passed.
+
+Ending Cell 31-----------------------------------------
+Executing Cell 32--------------------------------------
+Ending Cell 32-----------------------------------------
+Executing Cell 33--------------------------------------
+Phase 7 predictor checks passed.
+
+Ending Cell 33-----------------------------------------
+Executing Cell 34--------------------------------------
+Ending Cell 34-----------------------------------------
+Executing Cell 35--------------------------------------
+Ending Cell 35-----------------------------------------
+Executing Cell 36--------------------------------------
+Ending Cell 36-----------------------------------------
+Executing Cell 37--------------------------------------
+Tuning reused from tuning.json: {'markov_beta': 10.0, 'markov_decay': 0.002, 'logreg_alpha': 0.01, 'admit_margin': 0.1, 'max_prefetch_per_s': 1.0}
+Held-out log-loss: EWMA 0.5291, Markov 0.3442, LogReg 0.3929
+
+Ending Cell 37-----------------------------------------
+Executing Cell 38--------------------------------------
+Ending Cell 38-----------------------------------------
+Executing Cell 39--------------------------------------
+GPU policy selection reused from policies.json: ['LRU', 'Freq-retain', 'EWMA+R1', 'EWMA+admission', 'Markov+idle', 'Oracle+admission']
+
+saved figure: figures/figS1_sim_screen.png
+
+<Figure size 1290x762 with 2 Axes>
+config            L32x8-eager  L64x16-eager  L8x2-eager  M32x8-eager  \
+policy                                                                 
+LRU                      0.00          0.00        0.00         0.00   
+Freq-retain             -0.35          0.03       -0.30        -0.17   
+EWMA                     4.35          0.00       39.43         2.13   
+EWMA+R1                  1.99          0.00        2.01         0.97   
+EWMA+admission          -0.02          0.00       -0.16        -0.01   
+EWMA+idle               -0.13          0.00       -0.25        -0.06   
+Markov                   5.11          0.00       41.05         2.50   
+Markov+R1                2.23          0.00        3.06         1.09   
+Markov+admission        -0.02          0.00       -0.24        -0.01   
+Markov+idle             -0.12          0.00       -0.31        -0.06   
+LogReg                  15.78          1.03       47.94         7.71   
+LogReg+R1                6.70          0.88        5.34         3.18   
+LogReg+admission        -0.05         -0.02        0.08        -0.03   
+LogReg+idle             -0.07         -0.01        0.29        -0.02   
+Oracle                  -6.83        -10.35       78.85        -3.35   
+Oracle+R1               -9.88        -10.72       -2.98        -4.83   
+Oracle+admission        -9.24         -9.57       -5.20        -4.52   
+Oracle+idle            -16.36        -17.41       -6.31        -7.99   
+
+config            M64x16-eager  M8x2-eager  S32x8-eager  S64x16-eager  \
+policy                                                                  
+LRU                       0.00        0.00         0.00          0.00   
+Freq-retain               0.02       -0.16        -0.06          0.01   
+EWMA                      0.00       17.99         0.75          0.00   
+EWMA+R1                   0.00        0.96         0.35          0.00   
+EWMA+admission            0.00       -0.07        -0.01          0.00   
+EWMA+idle                 0.00       -0.13        -0.03          0.00   
+Markov                    0.00       18.76         0.89          0.00   
+Markov+R1                 0.00        1.49         0.38          0.00   
+Markov+admission          0.00       -0.12        -0.00          0.00   
+Markov+idle               0.00       -0.17        -0.02          0.00   
+LogReg                    0.50       22.75         2.34          0.16   
+LogReg+R1                 0.43        2.63         1.06          0.14   
+LogReg+admission         -0.01        0.03        -0.01         -0.00   
+LogReg+idle              -0.01        0.14        -0.01         -0.00   
+Oracle                   -5.07       36.49        -1.26         -1.86   
+Oracle+R1                -5.24       -1.53        -1.78         -1.92   
+Oracle+admission         -4.68       -2.63        -1.67         -1.73   
+Oracle+idle              -8.48       -3.16        -2.93         -3.09   
+
+config            S8x2-eager  
+policy                        
+LRU                     0.00  
+Freq-retain            -0.06  
+EWMA                    6.15  
+EWMA+R1                 0.35  
+EWMA+admission         -0.02  
+EWMA+idle              -0.06  
+Markov                  6.42  
+Markov+R1               0.55  
+Markov+admission       -0.02  
+Markov+idle            -0.07  
+LogReg                  8.07  
+LogReg+R1               1.00  
+LogReg+admission        0.01  
+LogReg+idle             0.05  
+Oracle                 12.84  
+Oracle+R1              -0.59  
+Oracle+admission       -1.01  
+Oracle+idle            -1.19  
+Ending Cell 39-----------------------------------------
+Executing Cell 40--------------------------------------
+Ending Cell 40-----------------------------------------
+Executing Cell 41--------------------------------------
+Phase 2: ['LRU', 'EWMA+admission', 'Oracle+admission'] (+ LRU A/A repeat; + naive EWMA in S8x2-eager)
+Phase 3: ['LRU', 'Freq-retain', 'EWMA+R1', 'EWMA+admission', 'Markov+idle', 'Oracle+admission']
+Phase 4: ['LRU', 'Markov+admission', 'EWMA+R1', 'Oracle+admission']
+Phase 5: ['LRU', 'EWMA+admission', 'Markov+idle', 'Oracle+admission'] | +idle block: ['LRU', 'EWMA+idle', 'Markov+idle']
+
+Ending Cell 41-----------------------------------------
+Executing Cell 42--------------------------------------
+Ending Cell 42-----------------------------------------
+Executing Cell 43--------------------------------------
+dtype bfloat16 | capability (12, 0) | prompt tokens 64
+
+Ending Cell 43-----------------------------------------
+Executing Cell 44--------------------------------------
+Ending Cell 44-----------------------------------------
+Executing Cell 45--------------------------------------
+Ending Cell 45-----------------------------------------
+Executing Cell 46--------------------------------------
+Ending Cell 46-----------------------------------------
+Executing Cell 47--------------------------------------
+Ending Cell 47-----------------------------------------
+Executing Cell 48--------------------------------------
+Ending Cell 48-----------------------------------------
+Executing Cell 49--------------------------------------
+Ending Cell 49-----------------------------------------
+Executing Cell 50--------------------------------------
+Ending Cell 50-----------------------------------------
+Executing Cell 51--------------------------------------
+Ending Cell 51-----------------------------------------
+Executing Cell 52--------------------------------------
+Ending Cell 52-----------------------------------------
+Executing Cell 53--------------------------------------
+Ending Cell 53-----------------------------------------
+Executing Cell 54--------------------------------------
+Ending Cell 54-----------------------------------------
+Executing Cell 55--------------------------------------
+Ending Cell 55-----------------------------------------
+Executing Cell 56--------------------------------------
+Ending Cell 56-----------------------------------------
+Executing Cell 57--------------------------------------
+Ending Cell 57-----------------------------------------
+Executing Cell 58--------------------------------------
+Ending Cell 58-----------------------------------------
+Executing Cell 59--------------------------------------
+phase10: 64 replays planned, 0 already done, 64 to run over 1 configuration(s). Progress: /home/theoh/lora_cache_lab/results/final_20261208T034456Z/progress.txt
+
+[0;36m(MainProcess pid=113546)[0;0m [33mWARNING[0m [90m12-08 22:58:00[0m [90m[arg_utils.py:1945][0m The global random seed is set to 7. Since VLLM_ENABLE_V1_MULTIPROCESSING is set to False, this may affect the random state of the Python process that launched vLLM.
+
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+[0;36m(MainProcess pid=113546)[0;0m [33mWARNING[0m [90m12-08 22:58:00[0m [90m[vllm.py:1703][0m Enforce eager set, disabling torch.compile, CUDAGraphs, and JIT kernel warmup. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none and --kernel_config.enable_jit_warmup=False
+
+[0;36m(MainProcess pid=113546)[0;0m [33mWARNING[0m [90m12-08 22:58:00[0m [90m[vllm.py:1727][0m Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.
+
+[0;36m(MainProcess pid=113546)[0;0m [33mWARNING[0m [90m12-08 22:58:03[0m [90m[flashinfer.py:143][0m FlashInfer's precompiled kernels are missing or do not match flashinfer-python 0.7.0.post1 (flashinfer-cubin not installed, flashinfer-jit-cache not installed). FlashInfer then downloads and compiles kernels at startup, which can take several minutes, or fails to import mismatched ones. Run `vllm download-kernels` in this Python environment to install them.
+
+[0;36m(MainProcess pid=113546)[0;0m [33mWARNING[0m [90m12-08 22:58:03[0m [90m[buffer_utils.py:47][0m Pinned memory is not available on this platform; falling back to device memory for UVA buffers.
+
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:01<00:00,  1.24s/it]
+
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:01<00:00,  1.24s/it]
+
+
+
+[0;36m(MainProcess pid=113546)[0;0m [33mWARNING[0m [90m12-08 22:58:08[0m [90m[utils.py:276][0m Using default LoRA kernel configs
+
+2026-12-08 22:58:10,316 - INFO - autotuner.py:1046 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+
+2026-12-08 22:58:10,630 - INFO - autotuner.py:1069 - flashinfer.jit: [Autotuner]: Autotuning process ends
+
+[0;36m(MainProcess pid=113546)[0;0m [33mWARNING[0m [90m12-08 22:58:36[0m [90m[input_processor.py:289][0m vLLM has deprecated support for supporting different tokenizers for different LoRAs. By default, vLLM uses base model's tokenizer. If you are using a LoRA with its own tokenizer, consider specifying `--tokenizer [lora_path]` to use the LoRA tokenizer.
+
+[0;36m(MainProcess pid=113546)[0;0m [33mWARNING[0m [90m12-08 22:58:36[0m [90m[input_processor.py:408][0m Passing raw prompts to InputProcessor is deprecated and will be removed in the future. You should instead pass the outputs of Renderer.render_cmpl() or Renderer.render_chat().
+
+Engine L64x16-eager (bfloat16, rank 64, 64 adapters in CPU, 16 GPU slots) ready: start 11 s, adapter registration 26 s; GPU free 5.2/15.9 GiB
+
+[1/64] phase10/L64x16-eager/skewed_steady@x1/s1/MarkovW+idle/r0               TTFT mean     52 p95     79 ms | demand/100  32.5 | prefetch  42 (useful  15) | load delay   15.1 ms/req
+
+[2/64] phase10/L64x16-eager/skewed_steady@x3/s1/Look100+admission/r0          TTFT mean     51 p95     81 ms | demand/100   8.9 | prefetch  60 (useful  60) | load delay   18.3 ms/req
+
+[3/64] phase10/L64x16-eager/skewed_bursty@x2/s2/MarkovW+idle/r0               TTFT mean     56 p95     85 ms | demand/100  26.0 | prefetch  35 (useful   9) | load delay   19.1 ms/req
+
+[4/64] phase10/L64x16-eager/skewed_steady@x3/s2/Look50+admission/r0           TTFT mean     53 p95     81 ms | demand/100  11.2 | prefetch  60 (useful  60) | load delay   22.8 ms/req
+
+[5/64] phase10/L64x16-eager/skewed_steady@x2/s1/MarkovW+idle/r0               TTFT mean     53 p95     83 ms | demand/100  20.7 | prefetch  56 (useful  23) | load delay   13.5 ms/req
+
+[6/64] phase10/L64x16-eager/skewed_steady@x2/s2/Look50+admission/r0           TTFT mean     50 p95     75 ms | demand/100   6.5 | prefetch  57 (useful  57) | load delay   16.3 ms/req
+
+[7/64] phase10/L64x16-eager/skewed_steady@x1.5/s2/LRU/r0                      TTFT mean     53 p95     83 ms | demand/100  31.0 | prefetch   0 (useful   0) | load delay   18.4 ms/req
+
+[8/64] phase10/L64x16-eager/skewed_bursty@x3/s1/Look50+admission/r0           TTFT mean     52 p95     80 ms | demand/100   7.6 | prefetch  58 (useful  58) | load delay   22.2 ms/req
+
+[9/64] phase10/L64x16-eager/skewed_steady@x3/s2/LRU/r0                        TTFT mean     57 p95     86 ms | demand/100  26.8 | prefetch   0 (useful   0) | load delay   25.4 ms/req
+
+[10/64] phase10/L64x16-eager/skewed_steady@x1/s2/Look100+admission/r0          TTFT mean     45 p95     64 ms | demand/100   1.5 | prefetch  47 (useful  47) | load delay    8.7 ms/req
+
+backup → /mnt/c/Users/theoh/Work/5144/results_backup/final_20261208T034456Z (10 replays)
+
+[11/64] phase10/L64x16-eager/skewed_steady@x3/s2/Look100+admission/r0          TTFT mean     57 p95     86 ms | demand/100  11.2 | prefetch  60 (useful  60) | load delay   24.0 ms/req
+
+[12/64] phase10/L64x16-eager/skewed_bursty@x1.5/s1/Look100+admission/r0        TTFT mean     49 p95     69 ms | demand/100   2.8 | prefetch  45 (useful  45) | load delay   14.9 ms/req
+
+[13/64] phase10/L64x16-eager/skewed_bursty@x1/s2/Look100+admission/r0          TTFT mean     44 p95     64 ms | demand/100   1.2 | prefetch  32 (useful  32) | load delay    9.8 ms/req
+
+[14/64] phase10/L64x16-eager/skewed_bursty@x1.5/s2/LRU/r0                      TTFT mean     58 p95     89 ms | demand/100  30.9 | prefetch   0 (useful   0) | load delay   27.0 ms/req
+
+[15/64] phase10/L64x16-eager/skewed_steady@x3/s1/MarkovW+idle/r0               TTFT mean     59 p95     86 ms | demand/100  23.4 | prefetch  65 (useful  23) | load delay   21.1 ms/req
+
+[16/64] phase10/L64x16-eager/skewed_steady@x2/s2/LRU/r0                        TTFT mean     55 p95     83 ms | demand/100  28.1 | prefetch   0 (useful   0) | load delay   21.0 ms/req
+
+[17/64] phase10/L64x16-eager/skewed_bursty@x3/s2/MarkovW+idle/r0               TTFT mean     57 p95     86 ms | demand/100  23.5 | prefetch  41 (useful  16) | load delay   28.3 ms/req
+
+[18/64] phase10/L64x16-eager/skewed_bursty@x1.5/s1/LRU/r0                      TTFT mean     54 p95     87 ms | demand/100  28.1 | prefetch   0 (useful   0) | load delay   19.7 ms/req
+
+[19/64] phase10/L64x16-eager/skewed_steady@x1.5/s1/LRU/r0                      TTFT mean     54 p95     84 ms | demand/100  32.4 | prefetch   0 (useful   0) | load delay   18.9 ms/req
+
+[20/64] phase10/L64x16-eager/skewed_steady@x1/s1/Look100+admission/r0          TTFT mean     45 p95     63 ms | demand/100   2.6 | prefetch  47 (useful  47) | load delay    9.0 ms/req
+
+backup → /mnt/c/Users/theoh/Work/5144/results_backup/final_20261208T034456Z (20 replays)
+
+[21/64] phase10/L64x16-eager/skewed_bursty@x1.5/s1/Look50+admission/r0         TTFT mean     53 p95     80 ms | demand/100   2.8 | prefetch  45 (useful  45) | load delay   17.3 ms/req
+
+[22/64] phase10/L64x16-eager/skewed_bursty@x1.5/s1/MarkovW+idle/r0             TTFT mean     54 p95     83 ms | demand/100  20.2 | prefetch  29 (useful  16) | load delay   16.8 ms/req
+
+[23/64] phase10/L64x16-eager/skewed_steady@x2/s2/MarkovW+idle/r0               TTFT mean     59 p95     87 ms | demand/100  21.9 | prefetch  63 (useful  27) | load delay   18.3 ms/req
+
+[24/64] phase10/L64x16-eager/skewed_bursty@x2/s2/Look50+admission/r0           TTFT mean     49 p95     74 ms | demand/100   1.7 | prefetch  52 (useful  52) | load delay   14.7 ms/req
+
+[25/64] phase10/L64x16-eager/skewed_bursty@x2/s1/MarkovW+idle/r0               TTFT mean     53 p95     82 ms | demand/100  22.2 | prefetch  60 (useful  17) | load delay   15.1 ms/req
+
+[26/64] phase10/L64x16-eager/skewed_bursty@x2/s2/Look100+admission/r0          TTFT mean     48 p95     65 ms | demand/100   1.7 | prefetch  52 (useful  52) | load delay   14.0 ms/req
+
+[27/64] phase10/L64x16-eager/skewed_steady@x1.5/s1/MarkovW+idle/r0             TTFT mean     54 p95     84 ms | demand/100  27.7 | prefetch  52 (useful  17) | load delay   18.6 ms/req
+
+[28/64] phase10/L64x16-eager/skewed_steady@x2/s2/Look100+admission/r0          TTFT mean     50 p95     73 ms | demand/100   6.5 | prefetch  57 (useful  57) | load delay   16.9 ms/req
+
+[29/64] phase10/L64x16-eager/skewed_steady@x1/s2/MarkovW+idle/r0               TTFT mean     56 p95     87 ms | demand/100  30.6 | prefetch  50 (useful  14) | load delay   15.4 ms/req
+
+[30/64] phase10/L64x16-eager/skewed_bursty@x3/s1/LRU/r0                        TTFT mean     59 p95     88 ms | demand/100  24.8 | prefetch   0 (useful   0) | load delay   28.0 ms/req
+
+backup → /mnt/c/Users/theoh/Work/5144/results_backup/final_20261208T034456Z (30 replays)
+
+[31/64] phase10/L64x16-eager/skewed_bursty@x1/s1/Look100+admission/r0          TTFT mean     50 p95     67 ms | demand/100   1.2 | prefetch  47 (useful  47) | load delay   13.4 ms/req
+
+[32/64] phase10/L64x16-eager/skewed_bursty@x3/s2/Look50+admission/r0           TTFT mean     54 p95     83 ms | demand/100   8.7 | prefetch  60 (useful  60) | load delay   29.7 ms/req
+
+[33/64] phase10/L64x16-eager/skewed_bursty@x1.5/s2/Look50+admission/r0         TTFT mean     48 p95     67 ms | demand/100   2.1 | prefetch  54 (useful  54) | load delay   19.5 ms/req
+
+[34/64] phase10/L64x16-eager/skewed_bursty@x2/s2/LRU/r0                        TTFT mean     53 p95     83 ms | demand/100  30.4 | prefetch   0 (useful   0) | load delay   20.5 ms/req
+
+[35/64] phase10/L64x16-eager/skewed_bursty@x1/s2/LRU/r0                        TTFT mean     55 p95     88 ms | demand/100  41.2 | prefetch   0 (useful   0) | load delay   19.0 ms/req
+
+[36/64] phase10/L64x16-eager/skewed_steady@x1/s1/Look50+admission/r0           TTFT mean     45 p95     68 ms | demand/100   2.6 | prefetch  47 (useful  47) | load delay    9.6 ms/req
+
+[37/64] phase10/L64x16-eager/skewed_steady@x2/s1/Look50+admission/r0           TTFT mean     50 p95     74 ms | demand/100   4.3 | prefetch  55 (useful  55) | load delay   14.6 ms/req
+
+[38/64] phase10/L64x16-eager/skewed_steady@x1/s1/LRU/r0                        TTFT mean     54 p95     82 ms | demand/100  43.9 | prefetch   0 (useful   0) | load delay   19.3 ms/req
+
+[39/64] phase10/L64x16-eager/skewed_steady@x1.5/s2/Look50+admission/r0         TTFT mean     47 p95     66 ms | demand/100   3.6 | prefetch  55 (useful  55) | load delay   11.9 ms/req
+
+[40/64] phase10/L64x16-eager/skewed_steady@x1.5/s2/MarkovW+idle/r0             TTFT mean     56 p95     86 ms | demand/100  27.9 | prefetch  58 (useful  16) | load delay   17.6 ms/req
+
+backup → /mnt/c/Users/theoh/Work/5144/results_backup/final_20261208T034456Z (40 replays)
+
+[41/64] phase10/L64x16-eager/skewed_bursty@x1/s1/MarkovW+idle/r0               TTFT mean     56 p95     83 ms | demand/100  23.8 | prefetch  23 (useful  11) | load delay   14.4 ms/req
+
+[42/64] phase10/L64x16-eager/skewed_steady@x1.5/s1/Look50+admission/r0         TTFT mean     49 p95     74 ms | demand/100   5.2 | prefetch  47 (useful  47) | load delay   12.7 ms/req
+
+[43/64] phase10/L64x16-eager/skewed_bursty@x1.5/s2/MarkovW+idle/r0             TTFT mean     56 p95     82 ms | demand/100  29.8 | prefetch  19 (useful   7) | load delay   26.5 ms/req
+
+[44/64] phase10/L64x16-eager/skewed_bursty@x1.5/s2/Look100+admission/r0        TTFT mean     47 p95     65 ms | demand/100   2.1 | prefetch  54 (useful  54) | load delay   18.7 ms/req
+
+[45/64] phase10/L64x16-eager/skewed_steady@x1/s2/Look50+admission/r0           TTFT mean     47 p95     67 ms | demand/100   2.2 | prefetch  46 (useful  46) | load delay    9.7 ms/req
+
+[46/64] phase10/L64x16-eager/skewed_steady@x2/s1/LRU/r0                        TTFT mean     55 p95     83 ms | demand/100  28.0 | prefetch   0 (useful   0) | load delay   19.8 ms/req
+
+[47/64] phase10/L64x16-eager/skewed_bursty@x2/s1/Look100+admission/r0          TTFT mean     47 p95     67 ms | demand/100   3.1 | prefetch  50 (useful  50) | load delay   10.1 ms/req
+
+[48/64] phase10/L64x16-eager/skewed_bursty@x2/s1/LRU/r0                        TTFT mean     55 p95     84 ms | demand/100  28.9 | prefetch   0 (useful   0) | load delay   17.2 ms/req
+
+[49/64] phase10/L64x16-eager/skewed_steady@x3/s1/Look50+admission/r0           TTFT mean     51 p95     77 ms | demand/100   8.9 | prefetch  60 (useful  60) | load delay   18.1 ms/req
+
+[50/64] phase10/L64x16-eager/skewed_steady@x1.5/s2/Look100+admission/r0        TTFT mean     46 p95     63 ms | demand/100   3.0 | prefetch  56 (useful  56) | load delay   11.9 ms/req
+
+backup → /mnt/c/Users/theoh/Work/5144/results_backup/final_20261208T034456Z (50 replays)
+
+[51/64] phase10/L64x16-eager/skewed_bursty@x3/s1/Look100+admission/r0          TTFT mean     55 p95     83 ms | demand/100   7.6 | prefetch  58 (useful  58) | load delay   24.1 ms/req
+
+[52/64] phase10/L64x16-eager/skewed_steady@x1/s2/LRU/r0                        TTFT mean     55 p95     86 ms | demand/100  36.6 | prefetch   0 (useful   0) | load delay   18.7 ms/req
+
+[53/64] phase10/L64x16-eager/skewed_bursty@x1/s2/MarkovW+idle/r0               TTFT mean     54 p95     83 ms | demand/100  33.8 | prefetch  22 (useful   7) | load delay   15.9 ms/req
+
+[54/64] phase10/L64x16-eager/skewed_bursty@x3/s2/LRU/r0                        TTFT mean     57 p95     87 ms | demand/100  26.2 | prefetch   0 (useful   0) | load delay   32.0 ms/req
+
+[55/64] phase10/L64x16-eager/skewed_steady@x2/s1/Look100+admission/r0          TTFT mean     48 p95     70 ms | demand/100   4.3 | prefetch  55 (useful  55) | load delay   14.6 ms/req
+
+[56/64] phase10/L64x16-eager/skewed_bursty@x1/s2/Look50+admission/r0           TTFT mean     45 p95     65 ms | demand/100   1.2 | prefetch  32 (useful  32) | load delay    9.5 ms/req
+
+[57/64] phase10/L64x16-eager/skewed_bursty@x1/s1/Look50+admission/r0           TTFT mean     46 p95     64 ms | demand/100   1.2 | prefetch  47 (useful  47) | load delay   10.1 ms/req
+
+[58/64] phase10/L64x16-eager/skewed_bursty@x3/s1/MarkovW+idle/r0               TTFT mean     56 p95     86 ms | demand/100  21.6 | prefetch  60 (useful  26) | load delay   23.0 ms/req
+
+[59/64] phase10/L64x16-eager/skewed_bursty@x2/s1/Look50+admission/r0           TTFT mean     48 p95     73 ms | demand/100   4.1 | prefetch  48 (useful  48) | load delay   11.3 ms/req
+
+[60/64] phase10/L64x16-eager/skewed_steady@x3/s2/MarkovW+idle/r0               TTFT mean     57 p95     85 ms | demand/100  24.2 | prefetch  29 (useful   9) | load delay   23.2 ms/req
+
+backup → /mnt/c/Users/theoh/Work/5144/results_backup/final_20261208T034456Z (60 replays)
+
+[61/64] phase10/L64x16-eager/skewed_steady@x3/s1/LRU/r0                        TTFT mean     60 p95     91 ms | demand/100  26.0 | prefetch   0 (useful   0) | load delay   24.1 ms/req
+
+[62/64] phase10/L64x16-eager/skewed_bursty@x3/s2/Look100+admission/r0          TTFT mean     53 p95     82 ms | demand/100   9.0 | prefetch  60 (useful  60) | load delay   27.6 ms/req
+
+[63/64] phase10/L64x16-eager/skewed_steady@x1.5/s1/Look100+admission/r0        TTFT mean     47 p95     69 ms | demand/100   5.2 | prefetch  47 (useful  47) | load delay   12.7 ms/req
+
+[64/64] phase10/L64x16-eager/skewed_bursty@x1/s1/LRU/r0                        TTFT mean     55 p95     81 ms | demand/100  29.2 | prefetch   0 (useful   0) | load delay   16.4 ms/req
+
+backup → /mnt/c/Users/theoh/Work/5144/results_backup/final_20261208T034456Z (end of phase10)
+phase10: 64/64 done (64 new, 67.4 min); validity all passed
+phase11: 84 replays planned, 0 already done, 84 to run over 1 configuration(s). Progress: /home/theoh/lora_cache_lab/results/final_20261208T034456Z/progress.txt
+
+[1/84] phase11/L64x16-eager/skewed_steady@x2.5/s1/MarkovW+idle/r0             TTFT mean     55 p95     81 ms | demand/100  21.6 | prefetch  59 (useful  27) | load delay   18.0 ms/req
+
+[2/84] phase11/L64x16-eager/skewed_steady@x0.5/s0/LRU/r0                      TTFT mean     49 p95     76 ms | demand/100  38.1 | prefetch   0 (useful   0) | load delay   11.5 ms/req
+
+[3/84] phase11/L64x16-eager/skewed_steady@x1.5/s1/MarkovW+idle/r0             TTFT mean     51 p95     81 ms | demand/100  27.7 | prefetch  54 (useful  17) | load delay   15.9 ms/req
+
+[4/84] phase11/L64x16-eager/skewed_steady@x2/s1/MarkovW+idle/r0               TTFT mean     51 p95     81 ms | demand/100  20.7 | prefetch  58 (useful  25) | load delay   13.2 ms/req
+
+[5/84] phase11/L64x16-eager/skewed_steady@x1.5/s0/MarkovW+idle/r0             TTFT mean     52 p95     78 ms | demand/100  23.2 | prefetch  43 (useful  20) | load delay   13.7 ms/req
+
+[6/84] phase11/L64x16-eager/skewed_steady@x1/s2/Oracle+admission/r0           TTFT mean     44 p95     61 ms | demand/100   1.5 | prefetch  47 (useful  47) | load delay    7.5 ms/req
+
+[7/84] phase11/L64x16-eager/skewed_steady@x2/s1/Oracle+admission/r0           TTFT mean     46 p95     63 ms | demand/100   3.9 | prefetch  55 (useful  55) | load delay   11.4 ms/req
+
+[8/84] phase11/L64x16-eager/skewed_steady@x0.5/s2/Oracle+admission/r0         TTFT mean     43 p95     64 ms | demand/100   1.4 | prefetch  26 (useful  26) | load delay    4.7 ms/req
+
+[9/84] phase11/L64x16-eager/skewed_steady@x2.5/s2/LRU/r0                      TTFT mean     55 p95     85 ms | demand/100  30.0 | prefetch   0 (useful   0) | load delay   24.0 ms/req
+
+[10/84] phase11/L64x16-eager/skewed_steady@x3/s0/LRU/r0                        TTFT mean     56 p95     85 ms | demand/100  28.6 | prefetch   0 (useful   0) | load delay   26.3 ms/req
+
+backup → /mnt/c/Users/theoh/Work/5144/results_backup/final_20261208T034456Z (10 replays)
+
+[11/84] phase11/L64x16-eager/skewed_steady@x1.5/s2/Look50+admission/r0         TTFT mean     53 p95     78 ms | demand/100   3.0 | prefetch  55 (useful  55) | load delay   12.9 ms/req
+
+[12/84] phase11/L64x16-eager/skewed_steady@x4/s2/LRU/r0                        TTFT mean     59 p95     87 ms | demand/100  29.7 | prefetch   0 (useful   0) | load delay   35.8 ms/req
+
+[13/84] phase11/L64x16-eager/skewed_steady@x4/s2/Look50+admission/r0           TTFT mean     56 p95     85 ms | demand/100  17.9 | prefetch  60 (useful  60) | load delay   33.2 ms/req
+
+[14/84] phase11/L64x16-eager/skewed_steady@x4/s1/LRU/r0                        TTFT mean     55 p95     83 ms | demand/100  24.1 | prefetch   0 (useful   0) | load delay   25.9 ms/req
+
+[15/84] phase11/L64x16-eager/skewed_steady@x2/s1/Look50+admission/r0           TTFT mean     48 p95     72 ms | demand/100   4.3 | prefetch  55 (useful  55) | load delay   14.3 ms/req
+
+[16/84] phase11/L64x16-eager/skewed_steady@x0.5/s0/Oracle+admission/r0         TTFT mean     41 p95     59 ms | demand/100   1.6 | prefetch  23 (useful  23) | load delay    4.6 ms/req
+
+[17/84] phase11/L64x16-eager/skewed_steady@x1.5/s1/LRU/r0                      TTFT mean     53 p95     80 ms | demand/100  32.4 | prefetch   0 (useful   0) | load delay   19.3 ms/req
+
+[18/84] phase11/L64x16-eager/skewed_steady@x0.5/s2/Look50+admission/r0         TTFT mean     44 p95     65 ms | demand/100   1.4 | prefetch  26 (useful  26) | load delay    5.1 ms/req
+
+[19/84] phase11/L64x16-eager/skewed_steady@x2.5/s2/Oracle+admission/r0         TTFT mean     51 p95     82 ms | demand/100  11.1 | prefetch  59 (useful  59) | load delay   21.0 ms/req
+
+[20/84] phase11/L64x16-eager/skewed_steady@x2.5/s1/Look50+admission/r0         TTFT mean     51 p95     79 ms | demand/100   5.8 | prefetch  57 (useful  57) | load delay   16.7 ms/req
+
+backup → /mnt/c/Users/theoh/Work/5144/results_backup/final_20261208T034456Z (20 replays)
+
+[21/84] phase11/L64x16-eager/skewed_steady@x1/s2/MarkovW+idle/r0               TTFT mean     59 p95     90 ms | demand/100  30.6 | prefetch  51 (useful  14) | load delay   15.5 ms/req
+
+[22/84] phase11/L64x16-eager/skewed_steady@x4/s2/Oracle+admission/r0           TTFT mean     58 p95     92 ms | demand/100  18.3 | prefetch  60 (useful  60) | load delay   37.2 ms/req
+
+[23/84] phase11/L64x16-eager/skewed_steady@x2.5/s0/LRU/r0                      TTFT mean     59 p95     89 ms | demand/100  31.4 | prefetch   0 (useful   0) | load delay   28.5 ms/req
+
+[24/84] phase11/L64x16-eager/skewed_steady@x0.5/s1/Oracle+admission/r0         TTFT mean     39 p95     58 ms | demand/100   0.0 | prefetch  20 (useful  20) | load delay    3.6 ms/req
+
+[25/84] phase11/L64x16-eager/skewed_steady@x1/s0/Look50+admission/r0           TTFT mean     48 p95     84 ms | demand/100   2.4 | prefetch  40 (useful  40) | load delay    9.2 ms/req
+
+[26/84] phase11/L64x16-eager/skewed_steady@x2/s1/LRU/r0                        TTFT mean     57 p95     94 ms | demand/100  28.0 | prefetch   0 (useful   0) | load delay   23.9 ms/req
+
+[27/84] phase11/L64x16-eager/skewed_steady@x4/s1/Look50+admission/r0           TTFT mean     56 p95     88 ms | demand/100  11.5 | prefetch  59 (useful  59) | load delay   26.2 ms/req
+
+[28/84] phase11/L64x16-eager/skewed_steady@x1.5/s0/LRU/r0                      TTFT mean     54 p95     82 ms | demand/100  31.9 | prefetch   0 (useful   0) | load delay   18.1 ms/req
+
+[29/84] phase11/L64x16-eager/skewed_steady@x1.5/s0/Look50+admission/r0         TTFT mean     47 p95     66 ms | demand/100   2.2 | prefetch  55 (useful  55) | load delay   12.6 ms/req
+
+[30/84] phase11/L64x16-eager/skewed_steady@x2.5/s0/Oracle+admission/r0         TTFT mean     53 p95     83 ms | demand/100  11.1 | prefetch  59 (useful  59) | load delay   20.7 ms/req
+
+backup → /mnt/c/Users/theoh/Work/5144/results_backup/final_20261208T034456Z (30 replays)
+
+[31/84] phase11/L64x16-eager/skewed_steady@x0.5/s2/MarkovW+idle/r0             TTFT mean     59 p95     78 ms | demand/100  28.6 | prefetch  24 (useful   9) | load delay    9.5 ms/req
+
+[32/84] phase11/L64x16-eager/skewed_steady@x2.5/s1/LRU/r0                      TTFT mean     56 p95     85 ms | demand/100  25.8 | prefetch   0 (useful   0) | load delay   22.0 ms/req
+
+[33/84] phase11/L64x16-eager/skewed_steady@x3/s2/MarkovW+idle/r0               TTFT mean     55 p95     83 ms | demand/100  23.9 | prefetch  29 (useful   9) | load delay   22.9 ms/req
+
+[34/84] phase11/L64x16-eager/skewed_steady@x1/s1/LRU/r0                        TTFT mean     54 p95     82 ms | demand/100  43.9 | prefetch   0 (useful   0) | load delay   18.9 ms/req
+
+[35/84] phase11/L64x16-eager/skewed_steady@x4/s1/MarkovW+idle/r0               TTFT mean     58 p95     84 ms | demand/100  23.1 | prefetch  37 (useful  14) | load delay   26.0 ms/req
+
+[36/84] phase11/L64x16-eager/skewed_steady@x4/s0/MarkovW+idle/r0               TTFT mean     58 p95     91 ms | demand/100  26.8 | prefetch  18 (useful   5) | load delay   31.6 ms/req
+
+[37/84] phase11/L64x16-eager/skewed_steady@x1.5/s2/Oracle+admission/r0         TTFT mean     47 p95     66 ms | demand/100   3.0 | prefetch  55 (useful  55) | load delay   10.2 ms/req
+
+[38/84] phase11/L64x16-eager/skewed_steady@x4/s0/LRU/r0                        TTFT mean     57 p95     85 ms | demand/100  27.0 | prefetch   0 (useful   0) | load delay   30.7 ms/req
+
+[39/84] phase11/L64x16-eager/skewed_steady@x2/s0/Oracle+admission/r0           TTFT mean     49 p95     77 ms | demand/100   9.3 | prefetch  58 (useful  58) | load delay   18.3 ms/req
+
+[40/84] phase11/L64x16-eager/skewed_steady@x4/s0/Oracle+admission/r0           TTFT mean     53 p95     83 ms | demand/100  14.3 | prefetch  60 (useful  60) | load delay   28.6 ms/req
+
+backup → /mnt/c/Users/theoh/Work/5144/results_backup/final_20261208T034456Z (40 replays)
+
+[41/84] phase11/L64x16-eager/skewed_steady@x3/s1/Look50+admission/r0           TTFT mean     56 p95     84 ms | demand/100   8.9 | prefetch  60 (useful  60) | load delay   20.5 ms/req
+
+[42/84] phase11/L64x16-eager/skewed_steady@x2/s2/Look50+admission/r0           TTFT mean     52 p95     74 ms | demand/100   6.2 | prefetch  57 (useful  57) | load delay   16.8 ms/req
+
+[43/84] phase11/L64x16-eager/skewed_steady@x2/s0/Look50+admission/r0           TTFT mean     52 p95     76 ms | demand/100  10.2 | prefetch  59 (useful  59) | load delay   19.3 ms/req
+
+[44/84] phase11/L64x16-eager/skewed_steady@x0.5/s1/MarkovW+idle/r0             TTFT mean     45 p95     65 ms | demand/100  25.0 | prefetch  12 (useful   8) | load delay    9.2 ms/req
+
+[45/84] phase11/L64x16-eager/skewed_steady@x1.5/s1/Oracle+admission/r0         TTFT mean     47 p95     64 ms | demand/100   5.2 | prefetch  46 (useful  46) | load delay   11.5 ms/req
+
+[46/84] phase11/L64x16-eager/skewed_steady@x1.5/s0/Oracle+admission/r0         TTFT mean     47 p95     65 ms | demand/100   2.7 | prefetch  54 (useful  54) | load delay    9.6 ms/req
+
+[47/84] phase11/L64x16-eager/skewed_steady@x2.5/s2/MarkovW+idle/r0             TTFT mean     58 p95     84 ms | demand/100  26.3 | prefetch  58 (useful  24) | load delay   21.6 ms/req
+
+[48/84] phase11/L64x16-eager/skewed_steady@x3/s0/Look50+admission/r0           TTFT mean     54 p95     82 ms | demand/100  12.3 | prefetch  60 (useful  60) | load delay   24.0 ms/req
+
+[49/84] phase11/L64x16-eager/skewed_steady@x1/s0/Oracle+admission/r0           TTFT mean     44 p95     62 ms | demand/100   2.4 | prefetch  40 (useful  40) | load delay    6.9 ms/req
+
+[50/84] phase11/L64x16-eager/skewed_steady@x1.5/s2/MarkovW+idle/r0             TTFT mean     54 p95     82 ms | demand/100  27.4 | prefetch  61 (useful  19) | load delay   17.0 ms/req
+
+backup → /mnt/c/Users/theoh/Work/5144/results_backup/final_20261208T034456Z (50 replays)
+
+[51/84] phase11/L64x16-eager/skewed_steady@x3/s2/Oracle+admission/r0           TTFT mean     56 p95     84 ms | demand/100   9.9 | prefetch  59 (useful  59) | load delay   21.5 ms/req
+
+[52/84] phase11/L64x16-eager/skewed_steady@x2.5/s0/Look50+admission/r0         TTFT mean     55 p95     85 ms | demand/100  12.1 | prefetch  59 (useful  59) | load delay   21.3 ms/req
+
+[53/84] phase11/L64x16-eager/skewed_steady@x1/s0/MarkovW+idle/r0               TTFT mean     53 p95     76 ms | demand/100  29.8 | prefetch  26 (useful  11) | load delay   11.4 ms/req
+
+[54/84] phase11/L64x16-eager/skewed_steady@x0.5/s2/LRU/r0                      TTFT mean     52 p95     85 ms | demand/100  38.6 | prefetch   0 (useful   0) | load delay   12.9 ms/req
+
+[55/84] phase11/L64x16-eager/skewed_steady@x3/s2/Look50+admission/r0           TTFT mean     54 p95     82 ms | demand/100  10.9 | prefetch  60 (useful  60) | load delay   22.6 ms/req
+
+[56/84] phase11/L64x16-eager/skewed_steady@x2.5/s0/MarkovW+idle/r0             TTFT mean     56 p95     85 ms | demand/100  29.4 | prefetch  39 (useful  17) | load delay   24.4 ms/req
+
+[57/84] phase11/L64x16-eager/skewed_steady@x2/s0/MarkovW+idle/r0               TTFT mean     56 p95     89 ms | demand/100  26.4 | prefetch  44 (useful  25) | load delay   19.1 ms/req
+
+[58/84] phase11/L64x16-eager/skewed_steady@x4/s2/MarkovW+idle/r0               TTFT mean     58 p95     86 ms | demand/100  29.5 | prefetch   6 (useful   2) | load delay   34.4 ms/req
+
+[59/84] phase11/L64x16-eager/skewed_steady@x1/s0/LRU/r0                        TTFT mean     52 p95     81 ms | demand/100  34.7 | prefetch   0 (useful   0) | load delay   12.5 ms/req
+
+[60/84] phase11/L64x16-eager/skewed_steady@x4/s0/Look50+admission/r0           TTFT mean     54 p95     83 ms | demand/100  15.0 | prefetch  60 (useful  60) | load delay   28.4 ms/req
+
+backup → /mnt/c/Users/theoh/Work/5144/results_backup/final_20261208T034456Z (60 replays)
+
+[61/84] phase11/L64x16-eager/skewed_steady@x2.5/s1/Oracle+admission/r0         TTFT mean     54 p95     76 ms | demand/100   5.8 | prefetch  57 (useful  57) | load delay   16.2 ms/req
+
+[62/84] phase11/L64x16-eager/skewed_steady@x3/s0/MarkovW+idle/r0               TTFT mean     59 p95     94 ms | demand/100  27.8 | prefetch  30 (useful  14) | load delay   27.4 ms/req
+
+[63/84] phase11/L64x16-eager/skewed_steady@x1/s1/Oracle+admission/r0           TTFT mean     43 p95     61 ms | demand/100   2.6 | prefetch  47 (useful  47) | load delay    5.4 ms/req
+
+[64/84] phase11/L64x16-eager/skewed_steady@x0.5/s0/MarkovW+idle/r0             TTFT mean     48 p95     77 ms | demand/100  31.7 | prefetch  11 (useful   5) | load delay   10.2 ms/req
+
+[65/84] phase11/L64x16-eager/skewed_steady@x1/s2/LRU/r0                        TTFT mean     53 p95     82 ms | demand/100  36.6 | prefetch   0 (useful   0) | load delay   18.3 ms/req
+
+[66/84] phase11/L64x16-eager/skewed_steady@x0.5/s1/LRU/r0                      TTFT mean     51 p95     85 ms | demand/100  35.7 | prefetch   0 (useful   0) | load delay   12.3 ms/req
+
+[67/84] phase11/L64x16-eager/skewed_steady@x3/s1/MarkovW+idle/r0               TTFT mean     63 p95     99 ms | demand/100  24.3 | prefetch  52 (useful  17) | load delay   24.3 ms/req
+
+[68/84] phase11/L64x16-eager/skewed_steady@x1/s1/Look50+admission/r0           TTFT mean     47 p95     74 ms | demand/100   3.5 | prefetch  46 (useful  46) | load delay   10.1 ms/req
+
+[69/84] phase11/L64x16-eager/skewed_steady@x1.5/s1/Look50+admission/r0         TTFT mean     48 p95     75 ms | demand/100   5.2 | prefetch  47 (useful  47) | load delay   12.5 ms/req
+
+[70/84] phase11/L64x16-eager/skewed_steady@x4/s1/Oracle+admission/r0           TTFT mean     57 p95     86 ms | demand/100  11.5 | prefetch  59 (useful  59) | load delay   28.5 ms/req
+
+backup → /mnt/c/Users/theoh/Work/5144/results_backup/final_20261208T034456Z (70 replays)
+
+[71/84] phase11/L64x16-eager/skewed_steady@x2.5/s2/Look50+admission/r0         TTFT mean     69 p95    145 ms | demand/100  11.8 | prefetch  59 (useful  59) | load delay   42.7 ms/req
+
+[72/84] phase11/L64x16-eager/skewed_steady@x3/s1/LRU/r0                        TTFT mean     66 p95    108 ms | demand/100  26.0 | prefetch   0 (useful   0) | load delay   33.2 ms/req
+
+[73/84] phase11/L64x16-eager/skewed_steady@x0.5/s1/Look50+admission/r0         TTFT mean     44 p95     72 ms | demand/100   0.0 | prefetch  20 (useful  20) | load delay    7.2 ms/req
+
+[74/84] phase11/L64x16-eager/skewed_steady@x1.5/s2/LRU/r0                      TTFT mean     56 p95     89 ms | demand/100  31.0 | prefetch   0 (useful   0) | load delay   21.9 ms/req
+
+[75/84] phase11/L64x16-eager/skewed_steady@x2/s2/LRU/r0                        TTFT mean     54 p95     83 ms | demand/100  28.1 | prefetch   0 (useful   0) | load delay   21.0 ms/req
+
+[76/84] phase11/L64x16-eager/skewed_steady@x3/s1/Oracle+admission/r0           TTFT mean     51 p95     76 ms | demand/100   8.9 | prefetch  59 (useful  59) | load delay   19.2 ms/req
+
+[77/84] phase11/L64x16-eager/skewed_steady@x3/s2/LRU/r0                        TTFT mean     56 p95     86 ms | demand/100  26.5 | prefetch   0 (useful   0) | load delay   25.5 ms/req
+
+[78/84] phase11/L64x16-eager/skewed_steady@x2/s2/MarkovW+idle/r0               TTFT mean     55 p95     81 ms | demand/100  21.2 | prefetch  68 (useful  29) | load delay   15.9 ms/req
+
+[79/84] phase11/L64x16-eager/skewed_steady@x1/s2/Look50+admission/r0           TTFT mean     47 p95     67 ms | demand/100   1.5 | prefetch  47 (useful  47) | load delay    9.6 ms/req
+
+[80/84] phase11/L64x16-eager/skewed_steady@x2/s2/Oracle+admission/r0           TTFT mean     48 p95     68 ms | demand/100   5.4 | prefetch  57 (useful  57) | load delay   12.9 ms/req
+
+backup → /mnt/c/Users/theoh/Work/5144/results_backup/final_20261208T034456Z (80 replays)
+
+[81/84] phase11/L64x16-eager/skewed_steady@x0.5/s0/Look50+admission/r0         TTFT mean     44 p95     64 ms | demand/100   1.6 | prefetch  23 (useful  23) | load delay    3.7 ms/req
+
+[82/84] phase11/L64x16-eager/skewed_steady@x3/s0/Oracle+admission/r0           TTFT mean     53 p95     86 ms | demand/100  11.4 | prefetch  60 (useful  60) | load delay   24.2 ms/req
+
+[83/84] phase11/L64x16-eager/skewed_steady@x2/s0/LRU/r0                        TTFT mean     56 p95     86 ms | demand/100  34.1 | prefetch   0 (useful   0) | load delay   24.9 ms/req
+
+[84/84] phase11/L64x16-eager/skewed_steady@x1/s1/MarkovW+idle/r0               TTFT mean     52 p95     80 ms | demand/100  33.3 | prefetch  44 (useful  14) | load delay   14.9 ms/req
+
+backup → /mnt/c/Users/theoh/Work/5144/results_backup/final_20261208T034456Z (end of phase11)
+phase11: 84/84 done (84 new, 87.8 min); validity all passed
+phase12: 192 replays planned, 0 already done, 192 to run over 8 configuration(s). Progress: /home/theoh/lora_cache_lab/results/final_20261208T034456Z/progress.txt
+
+Engine L64x16-eager released; GPU free 14.7/15.9 GiB (OK)
+[0;36m(MainProcess pid=113546)[0;0m [33mWARNING[0m [90m12-09 01:33:51[0m [90m[arg_utils.py:1945][0m The global random seed is set to 7. Since VLLM_ENABLE_V1_MULTIPROCESSING is set to False, this may affect the random state of the Python process that launched vLLM.
+
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:09<00:00,  9.39s/it]
+
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:09<00:00,  9.39s/it]
+
+
+
+2026-12-09 01:34:06,904 - INFO - autotuner.py:1046 - flashinfer.jit: [Autotuner]: Autotuning process starts ...
+
+2026-12-09 01:34:06,972 - INFO - autotuner.py:1069 - flashinfer.jit: [Autotuner]: Autotuning process ends
+
+Engine S8x2-eager (bfloat16, rank 8, 8 adapters in CPU, 2 GPU slots) ready: start 16 s, adapter registration 0 s; GPU free 5.1/15.9 GiB
+
+[1/192] phase12/S8x2-eager/skewed_bursty/s2/LRU/r0                             TTFT mean     55 p95    107 ms | demand/100  44.8 | prefetch   0 (useful   0) | load delay    2.6 ms/req
+
+[2/192] phase12/S8x2-eager/skewed_bursty/s2/Look50+idle/r0                     TTFT mean     54 p95    113 ms | demand/100  19.0 | prefetch  15 (useful  15) | load delay    1.5 ms/req
+
+[3/192] phase12/S8x2-eager/skewed_bursty/s0/LRU/r0                             TTFT mean     53 p95     68 ms | demand/100  54.5 | prefetch   0 (useful   0) | load delay    3.6 ms/req
+
+[4/192] phase12/S8x2-eager/skewed_bursty/s0/Look100+admission/r0               TTFT mean     50 p95     70 ms | demand/100  16.7 | prefetch  27 (useful  26) | load delay    2.3 ms/req
+
+[5/192] phase12/S8x2-eager/skewed_bursty/s1/LRU/r0                             TTFT mean     61 p95    162 ms | demand/100  57.3 | prefetch   0 (useful   0) | load delay    3.8 ms/req
+
+[6/192] phase12/S8x2-eager/skewed_bursty/s2/Look100+admission/r0               TTFT mean     53 p95     84 ms | demand/100  10.3 | prefetch  21 (useful  20) | load delay    1.5 ms/req
+
+[7/192] phase12/S8x2-eager/skewed_steady/s0/Look100+admission/r0               TTFT mean     46 p95     67 ms | demand/100  12.6 | prefetch  42 (useful  42) | load delay    1.7 ms/req
+
+[8/192] phase12/S8x2-eager/skewed_steady/s2/Look100+admission/r0               TTFT mean     54 p95    119 ms | demand/100  17.7 | prefetch  39 (useful  38) | load delay    2.6 ms/req
+
+[9/192] phase12/S8x2-eager/skewed_bursty/s2/MarkovW+idle/r0                    TTFT mean     55 p95    116 ms | demand/100  41.4 | prefetch  13 (useful   4) | load delay    2.6 ms/req
+

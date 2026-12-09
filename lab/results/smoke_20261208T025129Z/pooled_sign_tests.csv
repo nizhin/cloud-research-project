@@ -1,0 +1,9 @@
+phase,policy,paired_cells,mean TTFT: better/worse,mean TTFT: sign p,p95 TTFT: better/worse,p95 TTFT: sign p,load delay: better/worse,load delay: sign p,demand loads: better/worse,demand loads: sign p,median Δ load delay (ms/req),median Δ mean TTFT (ms)
+smoke,EWMA+R1,1,1/0,1.0,1/0,1.0,0/1,1.0,1/0,1.0,0.3142853448877556,-2.282686873628734
+smoke,EWMA+admission,1,1/0,1.0,0/1,1.0,0/1,1.0,0/0,,0.045347965545982305,-0.7084687818473583
+smoke,Freq-retain,1,1/0,1.0,1/0,1.0,1/0,1.0,1/0,1.0,-0.336327321789192,-0.8197428965992941
+smoke,LRU (A/A),1,1/0,1.0,0/1,1.0,0/1,1.0,1/0,1.0,0.01828447128137567,-1.5957515405110172
+smoke,LogReg+admission,1,1/0,1.0,0/1,1.0,0/1,1.0,0/0,,0.08515181612349165,-1.3556412644871187
+smoke,LogReg+idle,1,1/0,1.0,1/0,1.0,0/1,1.0,0/0,,0.03766863221307126,-0.18429437964238815
+smoke,Markov+admission,1,1/0,1.0,1/0,1.0,1/0,1.0,0/0,,-0.0018488275516617136,-1.5906962989222748
+smoke,Oracle+admission,1,1/0,1.0,1/0,1.0,1/0,1.0,1/0,1.0,-0.7042422413627949,-2.0424618734361317

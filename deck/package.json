@@ -1,0 +1,9 @@
+{
+  "name": "lora-cache-deck",
+  "private": true,
+  "description": "Builds lora_cache_results.pptx with pptxgenjs",
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "pptxgenjs": "4.0.1"
+  }
+}

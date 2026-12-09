@@ -1,0 +1,257 @@
+{
+  "values": {
+    "markov_beta": 10.0,
+    "markov_decay": 0.002,
+    "logreg_alpha": 0.01,
+    "admit_margin": 0.1,
+    "max_prefetch_per_s": 1.0
+  },
+  "scope": "full",
+  "tuned_utc": "20261208T041122Z",
+  "seeds": [
+    500,
+    501,
+    502,
+    503
+  ],
+  "calibration_sources": {
+    "S8x2-eager": "measured",
+    "S32x8-eager": "prior from S8x2-eager",
+    "S64x16-eager": "prior from S8x2-eager",
+    "M8x2-eager": "measured",
+    "M32x8-eager": "prior from M8x2-eager",
+    "M64x16-eager": "prior from M8x2-eager",
+    "L8x2-eager": "measured",
+    "L32x8-eager": "prior from L8x2-eager",
+    "L64x16-eager": "prior from L8x2-eager"
+  },
+  "markov_grid": [
+    {
+      "markov_beta": 10.0,
+      "markov_decay": 0.002,
+      "log_loss": 0.3442253072197101
+    },
+    {
+      "markov_beta": 3.0,
+      "markov_decay": 0.002,
+      "log_loss": 0.34428941750043535
+    },
+    {
+      "markov_beta": 10.0,
+      "markov_decay": 0.01,
+      "log_loss": 0.3444779416080838
+    },
+    {
+      "markov_beta": 3.0,
+      "markov_decay": 0.01,
+      "log_loss": 0.34458837545883697
+    },
+    {
+      "markov_beta": 10.0,
+      "markov_decay": 0.3,
+      "log_loss": 0.344642907688945
+    },
+    {
+      "markov_beta": 10.0,
+      "markov_decay": 0.03,
+      "log_loss": 0.34467676890043997
+    },
+    {
+      "markov_beta": 10.0,
+      "markov_decay": 0.1,
+      "log_loss": 0.34469921652991636
+    },
+    {
+      "markov_beta": 3.0,
+      "markov_decay": 0.3,
+      "log_loss": 0.34472793484401504
+    },
+    {
+      "markov_beta": 3.0,
+      "markov_decay": 0.1,
+      "log_loss": 0.34492541875558524
+    },
+    {
+      "markov_beta": 3.0,
+      "markov_decay": 0.03,
+      "log_loss": 0.3449362800678171
+    },
+    {
+      "markov_beta": 1.0,
+      "markov_decay": 0.3,
+      "log_loss": 0.3449802018729364
+    },
+    {
+      "markov_beta": 1.0,
+      "markov_decay": 0.1,
+      "log_loss": 0.34562885529413484
+    },
+    {
+      "markov_beta": 1.0,
+      "markov_decay": 0.01,
+      "log_loss": 0.34603619357179705
+    },
+    {
+      "markov_beta": 1.0,
+      "markov_decay": 0.03,
+      "log_loss": 0.3460507389070991
+    },
+    {
+      "markov_beta": 1.0,
+      "markov_decay": 0.002,
+      "log_loss": 0.3463438140773567
+    },
+    {
+      "markov_beta": 0.2,
+      "markov_decay": 0.3,
+      "log_loss": 0.34658944012974685
+    },
+    {
+      "markov_beta": 0.2,
+      "markov_decay": 0.1,
+      "log_loss": 0.3500860132320796
+    },
+    {
+      "markov_beta": 0.05,
+      "markov_decay": 0.3,
+      "log_loss": 0.35190985891984167
+    },
+    {
+      "markov_beta": 0.2,
+      "markov_decay": 0.03,
+      "log_loss": 0.35365574439298947
+    },
+    {
+      "markov_beta": 0.2,
+      "markov_decay": 0.01,
+      "log_loss": 0.35609017283183947
+    },
+    {
+      "markov_beta": 0.2,
+      "markov_decay": 0.002,
+      "log_loss": 0.3586867666448641
+    },
+    {
+      "markov_beta": 0.05,
+      "markov_decay": 0.1,
+      "log_loss": 0.36246498599830157
+    },
+    {
+      "markov_beta": 0.05,
+      "markov_decay": 0.03,
+      "log_loss": 0.3712173775271501
+    },
+    {
+      "markov_beta": 0.05,
+      "markov_decay": 0.01,
+      "log_loss": 0.3760361342700733
+    },
+    {
+      "markov_beta": 0.05,
+      "markov_decay": 0.002,
+      "log_loss": 0.38051411766395987
+    }
+  ],
+  "logreg_grid": [
+    {
+      "logreg_alpha": 0.01,
+      "log_loss": 0.3929309759956448
+    },
+    {
+      "logreg_alpha": 0.001,
+      "log_loss": 0.4318633236055403
+    },
+    {
+      "logreg_alpha": 0.0001,
+      "log_loss": 0.673702012241118
+    }
+  ],
+  "admission_grid": [
+    {
+      "margin": 0.1,
+      "budget": 1.0,
+      "d_units": -0.006328192978514931
+    },
+    {
+      "margin": 0.1,
+      "budget": 2.0,
+      "d_units": -0.006328192978514931
+    },
+    {
+      "margin": 0.1,
+      "budget": 4.0,
+      "d_units": -0.006328192978514931
+    },
+    {
+      "margin": 0.25,
+      "budget": 1.0,
+      "d_units": -0.004016994179129763
+    },
+    {
+      "margin": 0.25,
+      "budget": 2.0,
+      "d_units": -0.004016994179129763
+    },
+    {
+      "margin": 0.25,
+      "budget": 4.0,
+      "d_units": -0.004016994179129763
+    },
+    {
+      "margin": 0.0,
+      "budget": 1.0,
+      "d_units": -0.003540554181555816
+    },
+    {
+      "margin": 0.0,
+      "budget": 2.0,
+      "d_units": -0.003540554181555816
+    },
+    {
+      "margin": 0.0,
+      "budget": 4.0,
+      "d_units": -0.003540554181555816
+    },
+    {
+      "margin": 0.5,
+      "budget": 1.0,
+      "d_units": -0.00028935185185185184
+    },
+    {
+      "margin": 0.5,
+      "budget": 2.0,
+      "d_units": -0.00028935185185185184
+    },
+    {
+      "margin": 0.5,
+      "budget": 4.0,
+      "d_units": -0.00028935185185185184
+    },
+    {
+      "margin": 1.0,
+      "budget": 1.0,
+      "d_units": 0.0
+    },
+    {
+      "margin": 1.0,
+      "budget": 2.0,
+      "d_units": 0.0
+    },
+    {
+      "margin": 1.0,
+      "budget": 4.0,
+      "d_units": 0.0
+    }
+  ],
+  "heldout_logloss": {
+    "EWMA": 0.5291086152116798,
+    "LogReg": 0.3929309759956448,
+    "Markov": 0.3442253072197101
+  },
+  "why": {
+    "markov": "lowest mean held-out log-loss of P(requested within H)",
+    "logreg": "lowest mean held-out log-loss, with the tuned Markov feature",
+    "admission": "lowest mean simulated \u0394 load delay vs LRU in units of the configuration load cost (ties \u2192 larger margin)"
+  },
+  "seconds": 3.2
+}

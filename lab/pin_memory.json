@@ -1,0 +1,27 @@
+{
+  "copies": [
+    {
+      "MB": 2,
+      "pageable_ms": 0.1729313000168986,
+      "pinned_ms": 0.1337242999852606,
+      "ratio": 1.2931927857237577
+    },
+    {
+      "MB": 37,
+      "pageable_ms": 2.395593899996129,
+      "pinned_ms": 1.410455300015201,
+      "ratio": 1.6984543217855332
+    },
+    {
+      "MB": 148,
+      "pageable_ms": 9.626843500018367,
+      "pinned_ms": 5.465290000006462,
+      "ratio": 1.7614515423713992
+    }
+  ],
+  "pinned_MB_achieved": 8584,
+  "pin_9p5GB_ok": false,
+  "pin_memory": false,
+  "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+  "measured_utc": "20261208T024231Z"
+}

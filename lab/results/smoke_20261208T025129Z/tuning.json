@@ -1,0 +1,247 @@
+{
+  "values": {
+    "markov_beta": 10.0,
+    "markov_decay": 0.3,
+    "logreg_alpha": 0.01,
+    "admit_margin": 0.25,
+    "max_prefetch_per_s": 1.0
+  },
+  "scope": "smoke",
+  "tuned_utc": "20261208T025138Z",
+  "seeds": [
+    500,
+    501
+  ],
+  "calibration_sources": {
+    "S8x2-eager": "prior"
+  },
+  "markov_grid": [
+    {
+      "markov_beta": 10.0,
+      "markov_decay": 0.3,
+      "log_loss": 0.6813696649009833
+    },
+    {
+      "markov_beta": 10.0,
+      "markov_decay": 0.1,
+      "log_loss": 0.6823642951171411
+    },
+    {
+      "markov_beta": 3.0,
+      "markov_decay": 0.3,
+      "log_loss": 0.6824388531911015
+    },
+    {
+      "markov_beta": 10.0,
+      "markov_decay": 0.03,
+      "log_loss": 0.6840415108007797
+    },
+    {
+      "markov_beta": 1.0,
+      "markov_decay": 0.3,
+      "log_loss": 0.6853623369755835
+    },
+    {
+      "markov_beta": 3.0,
+      "markov_decay": 0.1,
+      "log_loss": 0.6855826038449895
+    },
+    {
+      "markov_beta": 10.0,
+      "markov_decay": 0.01,
+      "log_loss": 0.6857161454250571
+    },
+    {
+      "markov_beta": 10.0,
+      "markov_decay": 0.002,
+      "log_loss": 0.6871449015255404
+    },
+    {
+      "markov_beta": 3.0,
+      "markov_decay": 0.03,
+      "log_loss": 0.6903038750398234
+    },
+    {
+      "markov_beta": 1.0,
+      "markov_decay": 0.1,
+      "log_loss": 0.6934725841852953
+    },
+    {
+      "markov_beta": 3.0,
+      "markov_decay": 0.01,
+      "log_loss": 0.6940545819578507
+    },
+    {
+      "markov_beta": 3.0,
+      "markov_decay": 0.002,
+      "log_loss": 0.6966194588670187
+    },
+    {
+      "markov_beta": 0.2,
+      "markov_decay": 0.3,
+      "log_loss": 0.6991877811238205
+    },
+    {
+      "markov_beta": 1.0,
+      "markov_decay": 0.03,
+      "log_loss": 0.7028514878168112
+    },
+    {
+      "markov_beta": 1.0,
+      "markov_decay": 0.01,
+      "log_loss": 0.7079261284948212
+    },
+    {
+      "markov_beta": 1.0,
+      "markov_decay": 0.002,
+      "log_loss": 0.7106948474137216
+    },
+    {
+      "markov_beta": 0.2,
+      "markov_decay": 0.1,
+      "log_loss": 0.7208837211757372
+    },
+    {
+      "markov_beta": 0.05,
+      "markov_decay": 0.3,
+      "log_loss": 0.7267843276299197
+    },
+    {
+      "markov_beta": 0.2,
+      "markov_decay": 0.03,
+      "log_loss": 0.733696584894632
+    },
+    {
+      "markov_beta": 0.2,
+      "markov_decay": 0.01,
+      "log_loss": 0.736154704282371
+    },
+    {
+      "markov_beta": 0.2,
+      "markov_decay": 0.002,
+      "log_loss": 0.7374699087106702
+    },
+    {
+      "markov_beta": 0.05,
+      "markov_decay": 0.1,
+      "log_loss": 0.7579632995496435
+    },
+    {
+      "markov_beta": 0.05,
+      "markov_decay": 0.002,
+      "log_loss": 0.7627914541434014
+    },
+    {
+      "markov_beta": 0.05,
+      "markov_decay": 0.01,
+      "log_loss": 0.762874906251204
+    },
+    {
+      "markov_beta": 0.05,
+      "markov_decay": 0.03,
+      "log_loss": 0.7647419925707384
+    }
+  ],
+  "logreg_grid": [
+    {
+      "logreg_alpha": 0.01,
+      "log_loss": 0.7840648860559448
+    },
+    {
+      "logreg_alpha": 0.001,
+      "log_loss": 0.872744598380679
+    },
+    {
+      "logreg_alpha": 0.0001,
+      "log_loss": 1.4849689315364631
+    }
+  ],
+  "admission_grid": [
+    {
+      "margin": 0.25,
+      "budget": 1.0,
+      "d_units": -0.01050267691918135
+    },
+    {
+      "margin": 0.25,
+      "budget": 2.0,
+      "d_units": -0.01050267691918135
+    },
+    {
+      "margin": 0.25,
+      "budget": 4.0,
+      "d_units": -0.01050267691918135
+    },
+    {
+      "margin": 0.1,
+      "budget": 1.0,
+      "d_units": -0.00885710456766394
+    },
+    {
+      "margin": 0.1,
+      "budget": 2.0,
+      "d_units": -0.00885710456766394
+    },
+    {
+      "margin": 0.1,
+      "budget": 4.0,
+      "d_units": -0.00885710456766394
+    },
+    {
+      "margin": 0.0,
+      "budget": 1.0,
+      "d_units": -0.0035663342096980597
+    },
+    {
+      "margin": 0.0,
+      "budget": 2.0,
+      "d_units": -0.0035663342096980597
+    },
+    {
+      "margin": 0.0,
+      "budget": 4.0,
+      "d_units": -0.0035663342096980597
+    },
+    {
+      "margin": 0.5,
+      "budget": 1.0,
+      "d_units": -0.0016881597230686458
+    },
+    {
+      "margin": 0.5,
+      "budget": 2.0,
+      "d_units": -0.0016881597230686458
+    },
+    {
+      "margin": 0.5,
+      "budget": 4.0,
+      "d_units": -0.0016881597230686458
+    },
+    {
+      "margin": 1.0,
+      "budget": 1.0,
+      "d_units": 0.0
+    },
+    {
+      "margin": 1.0,
+      "budget": 2.0,
+      "d_units": 0.0
+    },
+    {
+      "margin": 1.0,
+      "budget": 4.0,
+      "d_units": 0.0
+    }
+  ],
+  "heldout_logloss": {
+    "EWMA": 0.883278119465635,
+    "LogReg": 0.7840648860559448,
+    "Markov": 0.6813696649009833
+  },
+  "why": {
+    "markov": "lowest mean held-out log-loss of P(requested within H)",
+    "logreg": "lowest mean held-out log-loss, with the tuned Markov feature",
+    "admission": "lowest mean simulated \u0394 load delay vs LRU in units of the configuration load cost (ties \u2192 larger margin)"
+  },
+  "seconds": 0.9
+}

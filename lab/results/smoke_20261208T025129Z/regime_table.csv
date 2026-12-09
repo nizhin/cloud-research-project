@@ -1,0 +1,2 @@
+config,cls,lib,slots,mode,oracle_gain_ms,oracle_gain_ttft_ms,ewma_adm_gain_ms,ewma_adm_gain_ttft_ms,aa_p95_load_delay_ms,aa_p95_ttft_mean_ms,load_ms,load_over_step,lru_load_delay_ms,captured_share,oracle_above_noise
+S8x2-eager,S,8,2,eager,0.7042422413627949,2.0424618734361317,-0.045347965545982305,0.7084687818473583,0.01828447128137567,1.5957515405110172,4.134688000021924,0.13500419867067529,3.198933252840117,-0.0643925667654193,True

@@ -1,0 +1,1940 @@
+{
+  "sessions": [
+    {
+      "started_utc": "20261208T034456Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "221871d66c73390515c61b1ea6accafcb159470c",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "e599a908cad71b5bdae8fc0034077f33df35f71b1293e425b540c7a3156b865a"
+    },
+    {
+      "started_utc": "20261208T040206Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "221871d66c73390515c61b1ea6accafcb159470c",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "1104ae95a15c173be20919505ae5d0919b5f0569505415968ebc19074c7fea40"
+    },
+    {
+      "started_utc": "20261208T041105Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "221871d66c73390515c61b1ea6accafcb159470c",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "1104ae95a15c173be20919505ae5d0919b5f0569505415968ebc19074c7fea40"
+    },
+    {
+      "started_utc": "20261208T082914Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "221871d66c73390515c61b1ea6accafcb159470c",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "1104ae95a15c173be20919505ae5d0919b5f0569505415968ebc19074c7fea40"
+    },
+    {
+      "started_utc": "20261208T141803Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "221871d66c73390515c61b1ea6accafcb159470c",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "1104ae95a15c173be20919505ae5d0919b5f0569505415968ebc19074c7fea40"
+    },
+    {
+      "started_utc": "20261208T142015Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "221871d66c73390515c61b1ea6accafcb159470c",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "f74e6851c87d06cb0a88d4262ba712d746a9c09fc6e236720f7dedc7d454403f"
+    },
+    {
+      "started_utc": "20261208T145200Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "221871d66c73390515c61b1ea6accafcb159470c",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "dee52cec21b05d6275bc1cc48c0fdeaad0952f22f447ffcc5fc2a3c171352977"
+    },
+    {
+      "started_utc": "20261208T145312Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "221871d66c73390515c61b1ea6accafcb159470c",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "5d24f85d00da20fb4438e635b26063f0a81fd0f3292d0c7e4b992c4c35469449"
+    },
+    {
+      "started_utc": "20261208T163632Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "221871d66c73390515c61b1ea6accafcb159470c",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "5d24f85d00da20fb4438e635b26063f0a81fd0f3292d0c7e4b992c4c35469449"
+    },
+    {
+      "started_utc": "20261208T220024Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "d78dab7f490dcd7537d5ed8f17e15fd430ff7af87032dc0375dcfd82207d2e4a"
+    },
+    {
+      "started_utc": "20261208T233508Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "5daf43b31d4d6664f7cc83bcab7f8f573a78fefb91319ce035063e9590a45cd6"
+    },
+    {
+      "started_utc": "20261209T012853Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "5daf43b31d4d6664f7cc83bcab7f8f573a78fefb91319ce035063e9590a45cd6"
+    },
+    {
+      "started_utc": "20261209T020536Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "e6f9899ec16ab41fc31af632a59d30bd50d8d7638cdb09ec67e4fb04c20baaed"
+    },
+    {
+      "started_utc": "20261209T020626Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "75e7a88db0436c9cafbe0ce60d44f0bc4a94372350c0e835f0faf93c2ef80ecc"
+    },
+    {
+      "started_utc": "20261209T031245Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "91cc40381e1771728fbc9b2d64edbcb3b160e9bcf50af1b32c5302bc4f21cae1"
+    },
+    {
+      "started_utc": "20261209T042926Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "91cc40381e1771728fbc9b2d64edbcb3b160e9bcf50af1b32c5302bc4f21cae1"
+    },
+    {
+      "started_utc": "20261209T044230Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "91cc40381e1771728fbc9b2d64edbcb3b160e9bcf50af1b32c5302bc4f21cae1"
+    },
+    {
+      "started_utc": "20261209T045747Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "2019e16ff5f1f3a5c1b2cfad1651de7ad41558e6717b49061a518f446515f395"
+    },
+    {
+      "started_utc": "20261209T115746Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "77a89dd0c809492220819163b57afad6bbe54ffa1b3281e4b7a44a54b2344065"
+    },
+    {
+      "started_utc": "20261209T115838Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "77a89dd0c809492220819163b57afad6bbe54ffa1b3281e4b7a44a54b2344065"
+    },
+    {
+      "started_utc": "20261209T151751Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "77a89dd0c809492220819163b57afad6bbe54ffa1b3281e4b7a44a54b2344065"
+    },
+    {
+      "started_utc": "20261209T153524Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "77a89dd0c809492220819163b57afad6bbe54ffa1b3281e4b7a44a54b2344065"
+    },
+    {
+      "started_utc": "20261209T153800Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "6af3e94eb5a0e2d4e86fe9d33aadd873a9a846d063b49c23fc66feae495d6e87"
+    },
+    {
+      "started_utc": "20261209T153828Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "6af3e94eb5a0e2d4e86fe9d33aadd873a9a846d063b49c23fc66feae495d6e87"
+    },
+    {
+      "started_utc": "20261209T153850Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "0a1daaa0a9edf3b0d559135782bcaa3de68ce40e42de47e40b511d7584c89776"
+    },
+    {
+      "started_utc": "20261209T153912Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "0a1daaa0a9edf3b0d559135782bcaa3de68ce40e42de47e40b511d7584c89776"
+    },
+    {
+      "started_utc": "20261209T154001Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "0a1daaa0a9edf3b0d559135782bcaa3de68ce40e42de47e40b511d7584c89776"
+    },
+    {
+      "started_utc": "20261209T154110Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "7f1cb2f77dfcf7ecfd5fd090a600390cc007bd9205fd22478ab6d9bb9a102512"
+    },
+    {
+      "started_utc": "20261209T154239Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "dddaf98df802b66124daee084c06864119b8988d5ff2555c2f5509753b355782"
+    },
+    {
+      "started_utc": "20261209T154330Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "dddaf98df802b66124daee084c06864119b8988d5ff2555c2f5509753b355782"
+    },
+    {
+      "started_utc": "20261209T154400Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "dddaf98df802b66124daee084c06864119b8988d5ff2555c2f5509753b355782"
+    },
+    {
+      "started_utc": "20261209T212854Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "9d3238e9aa4b72c03233b471a7bccade5a522d93295826363b94730aefaa0b76"
+    },
+    {
+      "started_utc": "20261209T212949Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "9d3238e9aa4b72c03233b471a7bccade5a522d93295826363b94730aefaa0b76"
+    },
+    {
+      "started_utc": "20261209T213025Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "9d3238e9aa4b72c03233b471a7bccade5a522d93295826363b94730aefaa0b76"
+    },
+    {
+      "started_utc": "20261209T213100Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "ffe839dde33de7fe4f541235d39a7d37ca3449016b0087cee9f24f82a8d91a04"
+    },
+    {
+      "started_utc": "20261209T220553Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "d1aa2d51d4fcb8eb87056bd193eb1040a720277099b37a53c1413630423dae2f"
+    },
+    {
+      "started_utc": "20261209T220638Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "d1aa2d51d4fcb8eb87056bd193eb1040a720277099b37a53c1413630423dae2f"
+    },
+    {
+      "started_utc": "20261209T220752Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "47328bf0a7c3f8e0dbcb58e683aa0e5655620027d14d50ff7c00efd379460370"
+    },
+    {
+      "started_utc": "20261209T220915Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "47328bf0a7c3f8e0dbcb58e683aa0e5655620027d14d50ff7c00efd379460370"
+    },
+    {
+      "started_utc": "20261209T220925Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "47328bf0a7c3f8e0dbcb58e683aa0e5655620027d14d50ff7c00efd379460370"
+    },
+    {
+      "started_utc": "20261209T221303Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "9efbb842cde9439bf7313c48bc05d748351a7231dbb586b68f8866f3d03314a0"
+    },
+    {
+      "started_utc": "20261209T230128Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "b777a6816f5d5445890918912d0dfb130e67d005b9b6688d84eb6323b10ef229"
+    },
+    {
+      "started_utc": "20261209T230341Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "b777a6816f5d5445890918912d0dfb130e67d005b9b6688d84eb6323b10ef229"
+    },
+    {
+      "started_utc": "20261209T230500Z",
+      "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "wsl_kernel": "6.18.58.1-microsoft-standard-WSL2",
+      "wslconfig_memory": "24GB",
+      "mem_total_GiB": 23.5,
+      "cpu_count": 16,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti, 16311 MiB, 610.88",
+      "vllm": "0.32.0",
+      "torch": "2.13.0",
+      "transformers": "5.19.0",
+      "scikit-learn": "1.9.1",
+      "pin_memory_decision": {
+        "copies": [
+          {
+            "MB": 2,
+            "pageable_ms": 0.1729313000168986,
+            "pinned_ms": 0.1337242999852606,
+            "ratio": 1.2931927857237577
+          },
+          {
+            "MB": 37,
+            "pageable_ms": 2.395593899996129,
+            "pinned_ms": 1.410455300015201,
+            "ratio": 1.6984543217855332
+          },
+          {
+            "MB": 148,
+            "pageable_ms": 9.626843500018367,
+            "pinned_ms": 5.465290000006462,
+            "ratio": 1.7614515423713992
+          }
+        ],
+        "pinned_MB_achieved": 8584,
+        "pin_9p5GB_ok": false,
+        "pin_memory": false,
+        "reason": "pinned \u00d71.76 faster but only 8584 MB pinned (< 9.5 GB); keep unpinned and report as a limitation",
+        "measured_utc": "20261208T024231Z"
+      },
+      "git_commit": "6dc0b6ef9411b5e0a7cad5ce166182235f1f6940",
+      "notebook_uncommitted_changes": true,
+      "notebook_sha256": "8963f1463c52121d5a23db8dc89fb85cc806a6369262a54451acfe0110d17a58"
+    }
+  ]
+}

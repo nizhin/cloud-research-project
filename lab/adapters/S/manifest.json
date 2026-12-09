@@ -1,0 +1,458 @@
+{
+  "class": "S",
+  "rank": 8,
+  "modules": [
+    "q_proj",
+    "v_proj"
+  ],
+  "adapters": {
+    "1": {
+      "path": "S/adapter_001",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756008224953,
+      "sha256": "7861e533161c93109917b398906b1bdebc071c106fd4bb4990abfc38951627fe"
+    },
+    "2": {
+      "path": "S/adapter_002",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756025107382,
+      "sha256": "7212b3cc876aa42f19a96ca916c1001c783a3cb0b92d6b99fb52a8b2bcdb39e9"
+    },
+    "3": {
+      "path": "S/adapter_003",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756040304752,
+      "sha256": "a17a7a3c5b529f316503d373adb0f33ed961d6849c35ccf1ba4685a27cf597a8"
+    },
+    "4": {
+      "path": "S/adapter_004",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756055022169,
+      "sha256": "4392e46a9386bd3ebcdc5a7e4f09baeadb7431dd6977c141b5cd446c66b8da36"
+    },
+    "5": {
+      "path": "S/adapter_005",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756070057346,
+      "sha256": "6357154e232c5eb85512bc5c53cd5e2ffa400249b3865b4710e95c7dfa23a54d"
+    },
+    "6": {
+      "path": "S/adapter_006",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756084883446,
+      "sha256": "dcfe599dd3be0ad556ef67eb4e89f28903b05213af2c559f96cd6087661807e7"
+    },
+    "7": {
+      "path": "S/adapter_007",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756099594174,
+      "sha256": "b68217253ac67e61150978777f49a5099752373445ad922fae1f5723c324f57c"
+    },
+    "8": {
+      "path": "S/adapter_008",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756114359723,
+      "sha256": "955fb9ab2cced549e8895eaec61f800257a8f7b3dc879069ecf2b9e97db6366e"
+    },
+    "9": {
+      "path": "S/adapter_009",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756128960763,
+      "sha256": "883ca60b4ffa6b48e07ac4325132f6a9a50b7fc8c56c5854a9d4ea886230c73d"
+    },
+    "10": {
+      "path": "S/adapter_010",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756143597404,
+      "sha256": "6c00cdbf8d215a92e98e620037f561e356d49dd6c6366aa1a4ec5462f68ae3e9"
+    },
+    "11": {
+      "path": "S/adapter_011",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756158382984,
+      "sha256": "b73e59bbb80e602eb826b95537f4f8795e59ba7a5757ac3bd5c09deb1a9735d0"
+    },
+    "12": {
+      "path": "S/adapter_012",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756173624036,
+      "sha256": "3f820f1e486b4e06abf21de289b7afef3cffb7434fcbb750e654637c31b6963f"
+    },
+    "13": {
+      "path": "S/adapter_013",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756188463567,
+      "sha256": "02974582c7ff45cdbf969f150be859c0f0aaea7d174cf3101cd13751fc7224aa"
+    },
+    "14": {
+      "path": "S/adapter_014",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756203320837,
+      "sha256": "dd416a4e8066d2710ce01e7788fcf0d725a01b12e329718ddaa33e354844265b"
+    },
+    "15": {
+      "path": "S/adapter_015",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756218522877,
+      "sha256": "8f38ad5ec327d3ca5d721035761d3b945955a344b3fddc142793f1882ddf7e27"
+    },
+    "16": {
+      "path": "S/adapter_016",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756233606070,
+      "sha256": "2fbec69d576da2dd91dc1882a9b517d63f7f61c2f02c0701dc329eeca64389ff"
+    },
+    "17": {
+      "path": "S/adapter_017",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756247979205,
+      "sha256": "a959fe726314042dac172f994fa0f291e0512edb9e6c401ea1d71879577f4102"
+    },
+    "18": {
+      "path": "S/adapter_018",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756262760834,
+      "sha256": "e98877f91c54704137b54509c7a01c03ea41a27db6fb5c566471739cd15500c9"
+    },
+    "19": {
+      "path": "S/adapter_019",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756277539744,
+      "sha256": "81fac30fa1ccdaee36620537400ea98e1ad8947605dff18335d3cdec2208c1ee"
+    },
+    "20": {
+      "path": "S/adapter_020",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756292204820,
+      "sha256": "fca07758d4d7b86b64ea7aa1cbab4d11a4ddc5413247eed9d8830e9ef03cffa1"
+    },
+    "21": {
+      "path": "S/adapter_021",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756308659432,
+      "sha256": "a9d67ed0e0846a9ad8d1276560a34cae3030b7547fb5f237cfa8dff213178c50"
+    },
+    "22": {
+      "path": "S/adapter_022",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756323179365,
+      "sha256": "4910e7fc49a38198faa28da59501ea5f9494aa0a4b9bf7fd42cbdb47cdfd35e3"
+    },
+    "23": {
+      "path": "S/adapter_023",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756338576520,
+      "sha256": "27b6842d4284b616dc59e9e4018d0cf977da27030b8044d5b81ca9d4f476038a"
+    },
+    "24": {
+      "path": "S/adapter_024",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756353637820,
+      "sha256": "5126dcd7c4d617d4810a35f741e91595d0e54e4e4363d5d66da37ccb7a4bc0c1"
+    },
+    "25": {
+      "path": "S/adapter_025",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756368366195,
+      "sha256": "30aafe41815e69c47718267dfe6fe6689ebed7af65826c0d06b40f2a49e0af88"
+    },
+    "26": {
+      "path": "S/adapter_026",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756382798065,
+      "sha256": "590f5e5c1e7ba7f4f1a47e9a471f5d6350131e344f7ac2e25a270d8ea94146cc"
+    },
+    "27": {
+      "path": "S/adapter_027",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756397053352,
+      "sha256": "a23f04a3b3bcafa55f301ecaa6c6eae6b1bb3ff824e27e8c7e13e67e6dbbbfd8"
+    },
+    "28": {
+      "path": "S/adapter_028",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756417606786,
+      "sha256": "d582bc5c11b315de8d83250d9d1f118ec5bec53451a17e5513a7a2df1d7bb584"
+    },
+    "29": {
+      "path": "S/adapter_029",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756433081723,
+      "sha256": "f35204d1c0cb2d0c46d337403cdc604eec1896ffd8a2d711719205fdcadf34dd"
+    },
+    "30": {
+      "path": "S/adapter_030",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756448470117,
+      "sha256": "9e552b47a3ef9778c7b9c422d99037aff2549f5018ce83f3244dcc4a4209be0e"
+    },
+    "31": {
+      "path": "S/adapter_031",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756463177980,
+      "sha256": "0c894be0f9fe3cf01352fb28435a003880f63d4b70c0225791957df36ab11f08"
+    },
+    "32": {
+      "path": "S/adapter_032",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756479135604,
+      "sha256": "59ef40fb2ee46cdeb10e6a1be403a145fb8dd6934d65843a44f81a1da9e0fcef"
+    },
+    "33": {
+      "path": "S/adapter_033",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756494260062,
+      "sha256": "472cc51d18184baca04514cf4968d39b3c6f6d6b3a0d8aee167f9847ab986576"
+    },
+    "34": {
+      "path": "S/adapter_034",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756509823737,
+      "sha256": "b325c4b1861d434a899168a222c1f6d4a3ad61d37bc12893a4d665549f5a3008"
+    },
+    "35": {
+      "path": "S/adapter_035",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756524333859,
+      "sha256": "389a0ffd7912781ec1244ba151783865ced8e035c9a4938b8105ff94dd8cc88d"
+    },
+    "36": {
+      "path": "S/adapter_036",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756539543925,
+      "sha256": "c4767a93cb0c013d08beea5a44dbd76a52e9e22ff44ed7aa65d8f5818fb21601"
+    },
+    "37": {
+      "path": "S/adapter_037",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756554910034,
+      "sha256": "3dd7dd8e89e89a024bea247fcb80043ae7573b5b5beeb4c8f530c6c027b680c5"
+    },
+    "38": {
+      "path": "S/adapter_038",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756570698883,
+      "sha256": "e2f2b85ed05c4d1bf38a55c3fd2b5928fee78e0ceab43f80ab285c685d73032b"
+    },
+    "39": {
+      "path": "S/adapter_039",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756585406431,
+      "sha256": "db54cdf2d5ad57674160433e53eaa43d230d77b4620dfca020b568ec14581001"
+    },
+    "40": {
+      "path": "S/adapter_040",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756600353585,
+      "sha256": "a0b54fda7b693000ff3cd1326ba1b7f5b1395bf68be63df5d35a7e839a8158b4"
+    },
+    "41": {
+      "path": "S/adapter_041",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756615292649,
+      "sha256": "f03c0bf58e02848f1fa5aee5f3f9c8ac8e30616321bb1bedc1efc4a200acaaf4"
+    },
+    "42": {
+      "path": "S/adapter_042",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756630356766,
+      "sha256": "c01210b55233dfaa9063bee691699edd3e4df02501fca1fea340aa5a6bce10ec"
+    },
+    "43": {
+      "path": "S/adapter_043",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756645241112,
+      "sha256": "cf12083093c7f7277ea4671310e8a0990f0e587ceb6da88d00d56dbdd539ee2a"
+    },
+    "44": {
+      "path": "S/adapter_044",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756660821622,
+      "sha256": "b36ecc89109a6af446cb8d7bb304bc4028cb494b029aadbd94238811101dbdcc"
+    },
+    "45": {
+      "path": "S/adapter_045",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756675828512,
+      "sha256": "57b0026f490c1d61ffb33d76ababcacc23b8dca8fb8294f3e8b891c14ee26599"
+    },
+    "46": {
+      "path": "S/adapter_046",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756690699314,
+      "sha256": "16872dbce87c539a20d626f3e3aaec1fcecf34bdfe2513fc92ed9ed51aa479a3"
+    },
+    "47": {
+      "path": "S/adapter_047",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756705846898,
+      "sha256": "6527166281d430eb2451bcc420462fb49dcc4eb4fb0e99442bc2da32467f51fe"
+    },
+    "48": {
+      "path": "S/adapter_048",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756720984812,
+      "sha256": "f529ac45b45e0779239ffc24d04083cbb793592196f421812231bee5f7dc681f"
+    },
+    "49": {
+      "path": "S/adapter_049",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756735766731,
+      "sha256": "ba18f9d6e3ac1a9e2714e2cff91d7cf50c4a5e93f9e13cb2ddb19c53d3067baf"
+    },
+    "50": {
+      "path": "S/adapter_050",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756750394427,
+      "sha256": "111a7b687752238d1221641fdf0a89b1dd1a6b895c9420a34eaae8a5b015833b"
+    },
+    "51": {
+      "path": "S/adapter_051",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756765355151,
+      "sha256": "d62bf6a9133555d5ad9d54a7c9e7f14854fcfbee2f63b69d1e8695951f02f763"
+    },
+    "52": {
+      "path": "S/adapter_052",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756780235913,
+      "sha256": "82a10150c305121f79bf86bc88f0faa5698205f574f59efeaffcc1b6f612c0a2"
+    },
+    "53": {
+      "path": "S/adapter_053",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756795231037,
+      "sha256": "f5aeb7111e9c140264607be0079bf944b64677b896a4671de902cf584c0f4065"
+    },
+    "54": {
+      "path": "S/adapter_054",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756809590766,
+      "sha256": "cb3c74e86c71551961a4f508ab52d3f948d5f63f968d5bae16b5625a733d1d45"
+    },
+    "55": {
+      "path": "S/adapter_055",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756824334065,
+      "sha256": "ee2486175275c738cd195b4ed559cc3dc01ebeaddddb572b3975b42957d6cf44"
+    },
+    "56": {
+      "path": "S/adapter_056",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756838968922,
+      "sha256": "0483093c8865081129f860b5fb17b69fef8a223a2c87a7ed858b40fcaf7f106f"
+    },
+    "57": {
+      "path": "S/adapter_057",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756854120700,
+      "sha256": "1e1239c75533389534a8ef49d4836d82be9c021df1a9c7f3011f2f9e6d3b2e67"
+    },
+    "58": {
+      "path": "S/adapter_058",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756868898169,
+      "sha256": "f5ff9538a34bfa138cf808d639e7e3d4a4521bbc216a66a2597e3f6c0987030f"
+    },
+    "59": {
+      "path": "S/adapter_059",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756883669949,
+      "sha256": "46af375ab522614e478cff911a08aa990ead89e7624b97ac87408ea7aff4e832"
+    },
+    "60": {
+      "path": "S/adapter_060",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756898323786,
+      "sha256": "2818f463a1db3db7ac1872f83b3a65dcadfe37b4bf5fa74cc11026646e830b21"
+    },
+    "61": {
+      "path": "S/adapter_061",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756913242018,
+      "sha256": "18f8332551450f2c18bdc9726ef335ad6810db80c9db89060a1bd170fd5c3d12"
+    },
+    "62": {
+      "path": "S/adapter_062",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756928367367,
+      "sha256": "f76a304de700ec762ad8c25645e7119109a6d00b70b9fdccc0bc74099797bfd1"
+    },
+    "63": {
+      "path": "S/adapter_063",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756943076214,
+      "sha256": "9b82007443fcd94ad4b2ed6dc874f26cd289bd8d89223411216036dc7398ac63"
+    },
+    "64": {
+      "path": "S/adapter_064",
+      "payload_bytes": 2179072,
+      "file_bytes": 2193688,
+      "mtime_ns": 1796697756958241009,
+      "sha256": "b0fdfa73bcfb169edfed5326a5972ed77f29898ec6f3d58df3ba440c96151e14"
+    }
+  }
+}

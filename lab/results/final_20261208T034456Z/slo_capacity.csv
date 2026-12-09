@@ -1,0 +1,9 @@
+phase,config,policy,slo_ms,capacity_req_s,capacity_interpolated,where,lowest_rate,highest_rate,gain_vs_LRU_pct
+phase4,L64x16-eager,LRU,63.126099994406104,,,below,1.0,4.0,
+phase4,L64x16-eager,EWMA+R1,63.126099994406104,,,below,1.0,4.0,
+phase4,L64x16-eager,Markov+admission,63.126099994406104,,,below,1.0,4.0,
+phase4,L64x16-eager,Oracle+admission,63.126099994406104,3.0,3.1634412900735396,within,1.0,4.0,
+phase4,S8x2-eager,LRU,62.935464000474894,1.0,1.0119928598507597,within,1.0,4.0,0.0
+phase4,S8x2-eager,EWMA+R1,62.935464000474894,,,below,1.0,4.0,
+phase4,S8x2-eager,Markov+admission,62.935464000474894,1.0,1.0012072473641043,within,1.0,4.0,-1.0657795044370144
+phase4,S8x2-eager,Oracle+admission,62.935464000474894,1.0,1.009838204992908,within,1.0,4.0,-0.21291206127377338

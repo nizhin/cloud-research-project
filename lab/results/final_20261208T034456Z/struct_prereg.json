@@ -1,0 +1,679 @@
+{
+ "created_utc": "20261209T153822Z",
+ "status": "pre-registered before any simulation of the structured workloads; exploratory (added after Phases 2-12)",
+ "generators": "STRUCT_SPECS in notebook_src/p02_workloads.py section 2.2b, fixed before simulation",
+ "predictors": {
+  "Gap": "per-adapter gap hazard shrunk to pooled gaps",
+  "Succ": "successors within W s",
+  "LogRegG": "LogReg + gap ratio + warm popularity"
+ },
+ "tuning_grid": {
+  "gap_k": [
+   1.0,
+   5.0,
+   20.0
+  ],
+  "succ_w_s": [
+   1.0,
+   2.0,
+   3.0
+  ],
+  "succ_beta": [
+   1.0,
+   5.0
+  ],
+  "rules": [
+   "idle",
+   "admission"
+  ]
+ },
+ "tuning_rule": "per predictor, the setting and rule with the lowest mean simulated change in load delay vs LRU over the 3 structured scenarios x held-out seeds 500-503 on L64x16-eager at the moderate load level",
+ "gpu_plan": {
+  "phase": "phase13",
+  "configs": [
+   "L64x16-eager",
+   "L32x8-eager",
+   "M64x16-eager"
+  ],
+  "scenarios": [
+   "chat_sessions",
+   "periodic_tenants",
+   "agent_pipelines"
+  ],
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "policies": [
+   "LRU",
+   "Oracle+admission",
+   "Look50+admission",
+   "MarkovW+idle",
+   "Pop+idle",
+   "Gap+idle",
+   "Succ+idle",
+   "LogRegG+idle"
+  ],
+  "decision_rule": "as Part 9.2: paired delta vs LRU beyond the configuration A/A floor and 95% CI excluding 0",
+  "warm_start": true
+ },
+ "sim_predictions": "added below before the GPU run (key sim_predictions_gpu_cells)",
+ "amendments": [
+  {
+   "utc": "20261209T1545Z",
+   "before_any_policy_simulation": true,
+   "change": "periodic_tenants: background traffic fills the rate the N/2 tenant cap removes, so every configuration gets its target request rate (trace statistics showed M64x16 at 361 instead of ~500 requests and S8x2 at 56 instead of ~84)"
+  },
+  {
+   "utc": "20261209T1543Z",
+   "change": "Added Pop+idle (warm-started popularity, no structure) as a control: after the cold tuning, Succ gained 10.8 ms on periodic_tenants, where successor structure should not help."
+  },
+  {
+   "utc": "20261209T1543Z",
+   "change": "Warm start: every Phase 13 policy, LRU included, starts from LRU state after the 60 s history (prime_for). Phases 1-12 started each replay with an empty GPU cache; the simulator showed this inflates warm-started predictors (MarkovW+idle on the Phase 7 scenarios: -3.0 cold vs -1.0 ms/req warm). The grid was re-run warm and the same tuning rule applied: gap_k 20, succ_w_s 2, succ_beta 5, idle rule for all three."
+  },
+  {
+   "utc": "20261209T1543Z",
+   "change": "Added phase14: Phase 7 rerun with the warm start (LRU, Oracle+admission, Look100+admission, Look50+idle, MarkovW+idle; 7 scenarios x 3 seeds on L64x16-eager). Runs before phase13 (preset night4)."
+  }
+ ],
+ "tuning": {
+  "gap_k": 20.0,
+  "succ_w_s": 2.0,
+  "succ_beta": 5.0
+ },
+ "tuned_rules": {
+  "Gap": "idle",
+  "Succ": "idle",
+  "LogRegG": "idle (never prefetches under either rule; idle chosen on the tie)"
+ },
+ "tuning_grid_cold": [
+  {
+   "predictor": "Gap",
+   "rule": "idle",
+   "gap_k": 1.0,
+   "mean_d_ms": -4.85,
+   "chat_sessions": -0.56,
+   "periodic_tenants": -15.26,
+   "agent_pipelines": 1.27,
+   "succ_w_s": NaN,
+   "succ_beta": NaN
+  },
+  {
+   "predictor": "Gap",
+   "rule": "admission",
+   "gap_k": 1.0,
+   "mean_d_ms": 2.59,
+   "chat_sessions": 5.18,
+   "periodic_tenants": -3.36,
+   "agent_pipelines": 5.94,
+   "succ_w_s": NaN,
+   "succ_beta": NaN
+  },
+  {
+   "predictor": "Gap",
+   "rule": "idle",
+   "gap_k": 5.0,
+   "mean_d_ms": -4.47,
+   "chat_sessions": -1.28,
+   "periodic_tenants": -13.55,
+   "agent_pipelines": 1.43,
+   "succ_w_s": NaN,
+   "succ_beta": NaN
+  },
+  {
+   "predictor": "Gap",
+   "rule": "admission",
+   "gap_k": 5.0,
+   "mean_d_ms": 1.71,
+   "chat_sessions": 3.47,
+   "periodic_tenants": -2.84,
+   "agent_pipelines": 4.51,
+   "succ_w_s": NaN,
+   "succ_beta": NaN
+  },
+  {
+   "predictor": "Gap",
+   "rule": "idle",
+   "gap_k": 20.0,
+   "mean_d_ms": -4.63,
+   "chat_sessions": -2.71,
+   "periodic_tenants": -11.5,
+   "agent_pipelines": 0.33,
+   "succ_w_s": NaN,
+   "succ_beta": NaN
+  },
+  {
+   "predictor": "Gap",
+   "rule": "admission",
+   "gap_k": 20.0,
+   "mean_d_ms": -0.07,
+   "chat_sessions": 1.22,
+   "periodic_tenants": -4.66,
+   "agent_pipelines": 3.23,
+   "succ_w_s": NaN,
+   "succ_beta": NaN
+  },
+  {
+   "predictor": "Succ",
+   "rule": "idle",
+   "gap_k": NaN,
+   "mean_d_ms": -5.37,
+   "chat_sessions": -1.26,
+   "periodic_tenants": -10.27,
+   "agent_pipelines": -4.59,
+   "succ_w_s": 1.0,
+   "succ_beta": 1.0
+  },
+  {
+   "predictor": "Succ",
+   "rule": "admission",
+   "gap_k": NaN,
+   "mean_d_ms": -3.58,
+   "chat_sessions": -1.27,
+   "periodic_tenants": -7.7,
+   "agent_pipelines": -1.75,
+   "succ_w_s": 1.0,
+   "succ_beta": 1.0
+  },
+  {
+   "predictor": "Succ",
+   "rule": "idle",
+   "gap_k": NaN,
+   "mean_d_ms": -5.39,
+   "chat_sessions": -1.76,
+   "periodic_tenants": -11.04,
+   "agent_pipelines": -3.39,
+   "succ_w_s": 1.0,
+   "succ_beta": 5.0
+  },
+  {
+   "predictor": "Succ",
+   "rule": "admission",
+   "gap_k": NaN,
+   "mean_d_ms": -3.28,
+   "chat_sessions": -1.64,
+   "periodic_tenants": -6.39,
+   "agent_pipelines": -1.82,
+   "succ_w_s": 1.0,
+   "succ_beta": 5.0
+  },
+  {
+   "predictor": "Succ",
+   "rule": "idle",
+   "gap_k": NaN,
+   "mean_d_ms": -4.87,
+   "chat_sessions": -0.77,
+   "periodic_tenants": -8.72,
+   "agent_pipelines": -5.11,
+   "succ_w_s": 2.0,
+   "succ_beta": 1.0
+  },
+  {
+   "predictor": "Succ",
+   "rule": "admission",
+   "gap_k": NaN,
+   "mean_d_ms": -2.73,
+   "chat_sessions": 0.85,
+   "periodic_tenants": -6.98,
+   "agent_pipelines": -2.06,
+   "succ_w_s": 2.0,
+   "succ_beta": 1.0
+  },
+  {
+   "predictor": "Succ",
+   "rule": "idle",
+   "gap_k": NaN,
+   "mean_d_ms": -5.57,
+   "chat_sessions": -1.84,
+   "periodic_tenants": -10.82,
+   "agent_pipelines": -4.06,
+   "succ_w_s": 2.0,
+   "succ_beta": 5.0
+  },
+  {
+   "predictor": "Succ",
+   "rule": "admission",
+   "gap_k": NaN,
+   "mean_d_ms": -4.65,
+   "chat_sessions": -1.27,
+   "periodic_tenants": -10.1,
+   "agent_pipelines": -2.57,
+   "succ_w_s": 2.0,
+   "succ_beta": 5.0
+  },
+  {
+   "predictor": "Succ",
+   "rule": "idle",
+   "gap_k": NaN,
+   "mean_d_ms": -5.28,
+   "chat_sessions": -1.69,
+   "periodic_tenants": -10.71,
+   "agent_pipelines": -3.43,
+   "succ_w_s": 3.0,
+   "succ_beta": 1.0
+  },
+  {
+   "predictor": "Succ",
+   "rule": "admission",
+   "gap_k": NaN,
+   "mean_d_ms": -2.46,
+   "chat_sessions": 0.95,
+   "periodic_tenants": -7.83,
+   "agent_pipelines": -0.5,
+   "succ_w_s": 3.0,
+   "succ_beta": 1.0
+  },
+  {
+   "predictor": "Succ",
+   "rule": "idle",
+   "gap_k": NaN,
+   "mean_d_ms": -5.33,
+   "chat_sessions": -1.92,
+   "periodic_tenants": -10.66,
+   "agent_pipelines": -3.41,
+   "succ_w_s": 3.0,
+   "succ_beta": 5.0
+  },
+  {
+   "predictor": "Succ",
+   "rule": "admission",
+   "gap_k": NaN,
+   "mean_d_ms": -3.22,
+   "chat_sessions": -0.34,
+   "periodic_tenants": -8.73,
+   "agent_pipelines": -0.6,
+   "succ_w_s": 3.0,
+   "succ_beta": 5.0
+  },
+  {
+   "predictor": "LogRegG",
+   "rule": "idle",
+   "gap_k": NaN,
+   "mean_d_ms": -0.8,
+   "chat_sessions": -2.07,
+   "periodic_tenants": 0.0,
+   "agent_pipelines": -0.34,
+   "succ_w_s": NaN,
+   "succ_beta": NaN
+  },
+  {
+   "predictor": "LogRegG",
+   "rule": "admission",
+   "gap_k": NaN,
+   "mean_d_ms": -0.2,
+   "chat_sessions": -0.59,
+   "periodic_tenants": 0.0,
+   "agent_pipelines": 0.0,
+   "succ_w_s": NaN,
+   "succ_beta": NaN
+  }
+ ],
+ "tuning_grid_warm": [
+  {
+   "predictor": "Gap",
+   "rule": "idle",
+   "gap_k": 1.0,
+   "mean_d_ms": -1.63,
+   "chat_sessions": 4.3,
+   "periodic_tenants": -12.54,
+   "agent_pipelines": 3.34,
+   "succ_w_s": NaN,
+   "succ_beta": NaN
+  },
+  {
+   "predictor": "Gap",
+   "rule": "admission",
+   "gap_k": 1.0,
+   "mean_d_ms": 4.28,
+   "chat_sessions": 7.49,
+   "periodic_tenants": -1.55,
+   "agent_pipelines": 6.89,
+   "succ_w_s": NaN,
+   "succ_beta": NaN
+  },
+  {
+   "predictor": "Gap",
+   "rule": "idle",
+   "gap_k": 5.0,
+   "mean_d_ms": -1.53,
+   "chat_sessions": 2.95,
+   "periodic_tenants": -11.18,
+   "agent_pipelines": 3.62,
+   "succ_w_s": NaN,
+   "succ_beta": NaN
+  },
+  {
+   "predictor": "Gap",
+   "rule": "admission",
+   "gap_k": 5.0,
+   "mean_d_ms": 2.63,
+   "chat_sessions": 5.36,
+   "periodic_tenants": -2.4,
+   "agent_pipelines": 4.94,
+   "succ_w_s": NaN,
+   "succ_beta": NaN
+  },
+  {
+   "predictor": "Gap",
+   "rule": "idle",
+   "gap_k": 20.0,
+   "mean_d_ms": -1.78,
+   "chat_sessions": 1.59,
+   "periodic_tenants": -9.27,
+   "agent_pipelines": 2.34,
+   "succ_w_s": NaN,
+   "succ_beta": NaN
+  },
+  {
+   "predictor": "Gap",
+   "rule": "admission",
+   "gap_k": 20.0,
+   "mean_d_ms": 2.11,
+   "chat_sessions": 4.59,
+   "periodic_tenants": -2.41,
+   "agent_pipelines": 4.16,
+   "succ_w_s": NaN,
+   "succ_beta": NaN
+  },
+  {
+   "predictor": "Succ",
+   "rule": "idle",
+   "gap_k": NaN,
+   "mean_d_ms": -2.67,
+   "chat_sessions": 2.67,
+   "periodic_tenants": -7.66,
+   "agent_pipelines": -3.03,
+   "succ_w_s": 1.0,
+   "succ_beta": 1.0
+  },
+  {
+   "predictor": "Succ",
+   "rule": "admission",
+   "gap_k": NaN,
+   "mean_d_ms": -1.98,
+   "chat_sessions": 1.29,
+   "periodic_tenants": -6.1,
+   "agent_pipelines": -1.13,
+   "succ_w_s": 1.0,
+   "succ_beta": 1.0
+  },
+  {
+   "predictor": "Succ",
+   "rule": "idle",
+   "gap_k": NaN,
+   "mean_d_ms": -2.78,
+   "chat_sessions": 2.06,
+   "periodic_tenants": -8.57,
+   "agent_pipelines": -1.83,
+   "succ_w_s": 1.0,
+   "succ_beta": 5.0
+  },
+  {
+   "predictor": "Succ",
+   "rule": "admission",
+   "gap_k": NaN,
+   "mean_d_ms": -1.61,
+   "chat_sessions": 0.62,
+   "periodic_tenants": -5.01,
+   "agent_pipelines": -0.42,
+   "succ_w_s": 1.0,
+   "succ_beta": 5.0
+  },
+  {
+   "predictor": "Succ",
+   "rule": "idle",
+   "gap_k": NaN,
+   "mean_d_ms": -2.07,
+   "chat_sessions": 3.58,
+   "periodic_tenants": -6.56,
+   "agent_pipelines": -3.22,
+   "succ_w_s": 2.0,
+   "succ_beta": 1.0
+  },
+  {
+   "predictor": "Succ",
+   "rule": "admission",
+   "gap_k": NaN,
+   "mean_d_ms": -1.87,
+   "chat_sessions": 2.54,
+   "periodic_tenants": -8.04,
+   "agent_pipelines": -0.12,
+   "succ_w_s": 2.0,
+   "succ_beta": 1.0
+  },
+  {
+   "predictor": "Succ",
+   "rule": "idle",
+   "gap_k": NaN,
+   "mean_d_ms": -2.79,
+   "chat_sessions": 2.52,
+   "periodic_tenants": -8.66,
+   "agent_pipelines": -2.23,
+   "succ_w_s": 2.0,
+   "succ_beta": 5.0
+  },
+  {
+   "predictor": "Succ",
+   "rule": "admission",
+   "gap_k": NaN,
+   "mean_d_ms": -2.59,
+   "chat_sessions": 1.35,
+   "periodic_tenants": -8.73,
+   "agent_pipelines": -0.39,
+   "succ_w_s": 2.0,
+   "succ_beta": 5.0
+  },
+  {
+   "predictor": "Succ",
+   "rule": "idle",
+   "gap_k": NaN,
+   "mean_d_ms": -2.38,
+   "chat_sessions": 2.3,
+   "periodic_tenants": -8.3,
+   "agent_pipelines": -1.14,
+   "succ_w_s": 3.0,
+   "succ_beta": 1.0
+  },
+  {
+   "predictor": "Succ",
+   "rule": "admission",
+   "gap_k": NaN,
+   "mean_d_ms": -1.66,
+   "chat_sessions": 2.64,
+   "periodic_tenants": -8.11,
+   "agent_pipelines": 0.49,
+   "succ_w_s": 3.0,
+   "succ_beta": 1.0
+  },
+  {
+   "predictor": "Succ",
+   "rule": "idle",
+   "gap_k": NaN,
+   "mean_d_ms": -2.12,
+   "chat_sessions": 2.79,
+   "periodic_tenants": -8.11,
+   "agent_pipelines": -1.05,
+   "succ_w_s": 3.0,
+   "succ_beta": 5.0
+  },
+  {
+   "predictor": "Succ",
+   "rule": "admission",
+   "gap_k": NaN,
+   "mean_d_ms": -2.42,
+   "chat_sessions": 2.41,
+   "periodic_tenants": -8.79,
+   "agent_pipelines": -0.87,
+   "succ_w_s": 3.0,
+   "succ_beta": 5.0
+  },
+  {
+   "predictor": "LogRegG",
+   "rule": "idle",
+   "gap_k": NaN,
+   "mean_d_ms": 0.0,
+   "chat_sessions": 0.0,
+   "periodic_tenants": 0.0,
+   "agent_pipelines": 0.0,
+   "succ_w_s": NaN,
+   "succ_beta": NaN
+  },
+  {
+   "predictor": "LogRegG",
+   "rule": "admission",
+   "gap_k": NaN,
+   "mean_d_ms": 0.0,
+   "chat_sessions": 0.0,
+   "periodic_tenants": 0.0,
+   "agent_pipelines": 0.0,
+   "succ_w_s": NaN,
+   "succ_beta": NaN
+  }
+ ],
+ "sim_predictions_gpu_cells": {
+  "note": "simulated change in load delay vs LRU (ms/req), mean of GPU seeds 0-2, warm start, computed before any Phase 13/14 GPU replay",
+  "cells": {
+   "phase13|L64x16-eager|chat_sessions": {
+    "Oracle+admission": -6.16,
+    "Look50+admission": -6.37,
+    "MarkovW+idle": 0.51,
+    "Pop+idle": 0.86,
+    "Gap+idle": 2.71,
+    "Succ+idle": 1.23,
+    "LogRegG+idle": 0.0,
+    "LRU_ms": 12.2
+   },
+   "phase13|L64x16-eager|periodic_tenants": {
+    "Oracle+admission": -10.23,
+    "Look50+admission": -10.27,
+    "MarkovW+idle": -5.75,
+    "Pop+idle": -4.71,
+    "Gap+idle": -8.69,
+    "Succ+idle": -6.97,
+    "LogRegG+idle": 0.0,
+    "LRU_ms": 19.57
+   },
+   "phase13|L64x16-eager|agent_pipelines": {
+    "Oracle+admission": -9.97,
+    "Look50+admission": -10.8,
+    "MarkovW+idle": -2.76,
+    "Pop+idle": -2.5,
+    "Gap+idle": 3.84,
+    "Succ+idle": -3.93,
+    "LogRegG+idle": 0.0,
+    "LRU_ms": 21.8
+   },
+   "phase13|L32x8-eager|chat_sessions": {
+    "Oracle+admission": -10.18,
+    "Look50+admission": -9.67,
+    "MarkovW+idle": 1.21,
+    "Pop+idle": 0.6,
+    "Gap+idle": 3.47,
+    "Succ+idle": 1.29,
+    "LogRegG+idle": 2.29,
+    "LRU_ms": 17.91
+   },
+   "phase13|L32x8-eager|periodic_tenants": {
+    "Oracle+admission": -13.24,
+    "Look50+admission": -14.37,
+    "MarkovW+idle": -7.97,
+    "Pop+idle": -8.59,
+    "Gap+idle": -8.91,
+    "Succ+idle": -8.42,
+    "LogRegG+idle": 1.39,
+    "LRU_ms": 26.86
+   },
+   "phase13|L32x8-eager|agent_pipelines": {
+    "Oracle+admission": -11.96,
+    "Look50+admission": -11.99,
+    "MarkovW+idle": -3.46,
+    "Pop+idle": -1.6,
+    "Gap+idle": 0.5,
+    "Succ+idle": -2.92,
+    "LogRegG+idle": -0.06,
+    "LRU_ms": 27.32
+   },
+   "phase13|M64x16-eager|chat_sessions": {
+    "Oracle+admission": -3.31,
+    "Look50+admission": -1.62,
+    "MarkovW+idle": -0.2,
+    "Pop+idle": -0.25,
+    "Gap+idle": -0.1,
+    "Succ+idle": -0.37,
+    "LogRegG+idle": 0.07,
+    "LRU_ms": 30.01
+   },
+   "phase13|M64x16-eager|periodic_tenants": {
+    "Oracle+admission": -2.09,
+    "Look50+admission": -1.55,
+    "MarkovW+idle": -0.13,
+    "Pop+idle": -0.08,
+    "Gap+idle": -0.05,
+    "Succ+idle": -0.13,
+    "LogRegG+idle": -0.04,
+    "LRU_ms": 29.26
+   },
+   "phase13|M64x16-eager|agent_pipelines": {
+    "Oracle+admission": -2.38,
+    "Look50+admission": -1.35,
+    "MarkovW+idle": -0.63,
+    "Pop+idle": -0.42,
+    "Gap+idle": -0.06,
+    "Succ+idle": -0.42,
+    "LogRegG+idle": -0.09,
+    "LRU_ms": 29.16
+   },
+   "phase14|L64x16-eager|uniform_steady": {
+    "Oracle+admission": -13.57,
+    "Look100+admission": -13.78,
+    "Look50+idle": -8.41,
+    "MarkovW+idle": -0.33,
+    "LRU_ms": 30.4
+   },
+   "phase14|L64x16-eager|skewed_steady": {
+    "Oracle+admission": -6.36,
+    "Look100+admission": -6.95,
+    "Look50+idle": -4.01,
+    "MarkovW+idle": -1.28,
+    "LRU_ms": 12.49
+   },
+   "phase14|L64x16-eager|skewed_bursty": {
+    "Oracle+admission": -6.24,
+    "Look100+admission": -6.09,
+    "Look50+idle": -3.45,
+    "MarkovW+idle": 0.86,
+    "LRU_ms": 11.3
+   },
+   "phase14|L64x16-eager|skewed_local": {
+    "Oracle+admission": -9.05,
+    "Look100+admission": -7.46,
+    "Look50+idle": -3.82,
+    "MarkovW+idle": -0.46,
+    "LRU_ms": 14.72
+   },
+   "phase14|L64x16-eager|drift_abrupt": {
+    "Oracle+admission": -8.3,
+    "Look100+admission": -8.24,
+    "Look50+idle": -4.35,
+    "MarkovW+idle": 0.59,
+    "LRU_ms": 14.44
+   },
+   "phase14|L64x16-eager|drift_gradual": {
+    "Oracle+admission": -9.76,
+    "Look100+admission": -8.77,
+    "Look50+idle": -4.11,
+    "MarkovW+idle": 0.65,
+    "LRU_ms": 15.16
+   },
+   "phase14|L64x16-eager|sweep_cycle_0.9": {
+    "Oracle+admission": -10.25,
+    "Look100+admission": -8.38,
+    "Look50+idle": -4.64,
+    "MarkovW+idle": -5.8,
+    "LRU_ms": 17.05
+   }
+  }
+ }
+}

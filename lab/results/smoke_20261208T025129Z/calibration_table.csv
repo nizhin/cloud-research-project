@@ -1,0 +1,2 @@
+config,cls,lib,mode,load_ms,lo,hi,activation_host_ms,activation_cuda_ms,overhead_ms,decode_step_ms,load_over_step,knee_rate,unloaded_ttft_ms
+S8x2-eager,S,8,eager,4.134688000021924,3.7738249998255924,4.446976000281211,4.046881500016752,4.079488039016724,0.17538950010020926,30.62636599997859,0.13500419867067529,2.0,32.298566999998

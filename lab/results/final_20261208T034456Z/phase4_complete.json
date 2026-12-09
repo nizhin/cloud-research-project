@@ -1,0 +1,17 @@
+{
+  "phase": "phase4",
+  "replays_planned": 48,
+  "replays_done": 48,
+  "not_done": [],
+  "validity_all_passed": false,
+  "validity_failed": [
+    {
+      "check": "no failed replays outstanding",
+      "passed": false,
+      "detail": "phase5/L64x16-cuda_graphs/skewed_steady/s2/EWMA+admission/r0, phase5/L64x16-cuda_graphs/skewed_bursty/s0/EWMA+admission/r0, phase5/L64x16-cuda_graphs/skewed_steady/s1/Oracle+admission/r0, phase5/L64x16-cuda_graphs/skewed_steady/s1/LRU/r1, phase5/L64x16-cuda_graphs/skewed_steady/s1/LRU/r0"
+    }
+  ],
+  "finished_utc": "20261208T142040Z",
+  "new_replays_this_process": 0,
+  "minutes_this_process": 0.0
+}
